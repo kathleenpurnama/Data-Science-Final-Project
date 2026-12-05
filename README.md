@@ -5,14 +5,16 @@ This repository is used as part of my Data Science class' final project as a spa
 
 ## Project Website
 
-The full analysis is published as a website: **https://kathleenpurnama.github.io/Data-Science-Final-Project/**
+The project is published as a data story for a general audience: **https://kathleenpurnama.github.io/Data-Science-Final-Project/**
 
-It walks through every step of the notebook: data acquisition, cleaning and integration, feature engineering, six research questions, conclusions, limitations, and reflection.
+It covers the background, a plain-language summary of our process, the main findings, visualizations, and our interpretations of them. A [technical walkthrough](https://kathleenpurnama.github.io/Data-Science-Final-Project/notebook.html) of every notebook step (code, tables and figures) is also available.
 
 ## Repository Contents
 
 | File | Description |
 | --- | --- |
 | `Economic_Growth_and_Environmental_Sustainability.ipynb` | The complete final project notebook |
-| `index.html`, `assets/` | The project website (GitHub Pages) |
-| `scripts/build_site.py` | Regenerates the website from the notebook (`python3 scripts/build_site.py`) |
+| `index.html`, `assets/` | The project story (GitHub Pages home page) |
+| `notebook.html` | Technical walkthrough of every step in the notebook |
+| `data/site_data.json` | The numbers behind the story's charts, taken from the notebook's results |
+| `scripts/` | Python scripts that build the website from the notebook |

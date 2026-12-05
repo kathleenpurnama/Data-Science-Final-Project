@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the GitHub Pages site (index.html + assets/img) from the project notebook.
+"""Build the technical walkthrough page (notebook.html + assets/img) from the project notebook.
 
 Usage (from the repository root):
     python3 scripts/build_site.py
@@ -219,8 +219,8 @@ def main():
         "@@PYGMENTS@@": "",
     }.items():
         page = page.replace(key, val)
-    (ROOT / "index.html").write_text(page)
-    print(f"Built index.html: {len(sections)} sections, {n_code} code cells, {n_figs} figures")
+    (ROOT / "notebook.html").write_text(page)
+    print(f"Built notebook.html: {len(sections)} sections, {n_code} code cells, {n_figs} figures")
 
 
 TEMPLATE = """<!DOCTYPE html>
@@ -241,8 +241,9 @@ TEMPLATE = """<!DOCTYPE html>
 <div class="progress" id="progress"></div>
 
 <header class="topbar">
-  <a class="brand" href="#top"><span class="dot"></span>Kathleen Purnama</a>
+  <a class="brand" href="index.html"><span class="dot"></span>Kathleen Purnama</a>
   <nav>
+    <a class="btn outline" href="index.html">← Back to the story</a>
     <button class="btn ghost" id="toggle-code" type="button" aria-pressed="false">Show all code</button>
     <a class="btn solid" href="@@REPO_URL@@">GitHub</a>
   </nav>
@@ -252,7 +253,7 @@ TEMPLATE = """<!DOCTYPE html>
   <section class="hero">
     <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
     <div class="hero-inner">
-      <p class="eyebrow">CS 215 · Introduction to Data Science · Final Project</p>
+      <p class="eyebrow">Technical walkthrough · CS 215 · Final Project</p>
       <h1>Can Countries Get Richer <em>Without Costing the Earth?</em></h1>
       <p class="subtitle">Economic development, carbon emissions, and the global energy transition</p>
       <p class="byline">By <strong>Kathleen Purnama</strong> <span class="with">with Tabish Navaid</span></p>

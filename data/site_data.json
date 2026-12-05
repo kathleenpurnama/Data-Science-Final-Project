@@ -1,0 +1,4952 @@
+{
+ "q1_points": [
+  [
+   "Aruba",
+   "High income",
+   42783.2,
+   8.078
+  ],
+  [
+   "Afghanistan",
+   "Low income",
+   1983.8,
+   0.25
+  ],
+  [
+   "Angola",
+   "Lower middle income",
+   8597.5,
+   0.618
+  ],
+  [
+   "Albania",
+   "Upper middle income",
+   20501.6,
+   1.621
+  ],
+  [
+   "Andorra",
+   "High income",
+   64631.3,
+   5.437
+  ],
+  [
+   "United Arab Emirates",
+   "High income",
+   70239.8,
+   21.107
+  ],
+  [
+   "Argentina",
+   "Upper middle income",
+   27230.4,
+   4.145
+  ],
+  [
+   "Armenia",
+   "Upper middle income",
+   19402.8,
+   2.52
+  ],
+  [
+   "Antigua and Barbuda",
+   "High income",
+   28712.4,
+   6.792
+  ],
+  [
+   "Australia",
+   "High income",
+   60685.0,
+   14.588
+  ],
+  [
+   "Austria",
+   "High income",
+   64536.2,
+   6.204
+  ],
+  [
+   "Azerbaijan",
+   "Upper middle income",
+   21310.7,
+   4.098
+  ],
+  [
+   "Burundi",
+   "Low income",
+   1033.0,
+   0.056
+  ],
+  [
+   "Belgium",
+   "High income",
+   63042.0,
+   7.223
+  ],
+  [
+   "Benin",
+   "Lower middle income",
+   3721.2,
+   0.533
+  ],
+  [
+   "Burkina Faso",
+   "Low income",
+   2486.2,
+   0.304
+  ],
+  [
+   "Bangladesh",
+   "Lower middle income",
+   8242.4,
+   0.628
+  ],
+  [
+   "Bulgaria",
+   "High income",
+   33073.7,
+   5.081
+  ],
+  [
+   "Bahrain",
+   "High income",
+   57819.9,
+   24.947
+  ],
+  [
+   "Bahamas, The",
+   "High income",
+   35221.3,
+   6.191
+  ],
+  [
+   "Bosnia and Herzegovina",
+   "Upper middle income",
+   19804.9,
+   6.075
+  ],
+  [
+   "Belarus",
+   "Upper middle income",
+   27782.4,
+   6.114
+  ],
+  [
+   "Belize",
+   "Upper middle income",
+   12371.0,
+   1.936
+  ],
+  [
+   "Bermuda",
+   "High income",
+   102268.9,
+   7.869
+  ],
+  [
+   "Bolivia",
+   "Lower middle income",
+   11616.2,
+   2.077
+  ],
+  [
+   "Brazil",
+   "Upper middle income",
+   19079.8,
+   2.3
+  ],
+  [
+   "Barbados",
+   "High income",
+   20865.0,
+   4.634
+  ],
+  [
+   "Brunei Darussalam",
+   "High income",
+   76616.7,
+   23.941
+  ],
+  [
+   "Bhutan",
+   "Lower middle income",
+   14610.3,
+   2.219
+  ],
+  [
+   "Botswana",
+   "Upper middle income",
+   18932.5,
+   3.171
+  ],
+  [
+   "Central African Republic",
+   "Low income",
+   1132.7,
+   0.083
+  ],
+  [
+   "Canada",
+   "High income",
+   58088.4,
+   13.77
+  ],
+  [
+   "Switzerland",
+   "High income",
+   85383.4,
+   3.607
+  ],
+  [
+   "Chile",
+   "High income",
+   29600.4,
+   3.824
+  ],
+  [
+   "China",
+   "Upper middle income",
+   22687.3,
+   8.648
+  ],
+  [
+   "Cote d'Ivoire",
+   "Lower middle income",
+   6520.9,
+   0.525
+  ],
+  [
+   "Cameroon",
+   "Lower middle income",
+   4875.3,
+   0.297
+  ],
+  [
+   "Congo, Dem. Rep.",
+   "Low income",
+   1559.3,
+   0.042
+  ],
+  [
+   "Congo, Rep.",
+   "Lower middle income",
+   6172.3,
+   1.26
+  ],
+  [
+   "Colombia",
+   "Upper middle income",
+   18406.6,
+   2.014
+  ],
+  [
+   "Comoros",
+   "Lower middle income",
+   3508.2,
+   0.672
+  ],
+  [
+   "Cabo Verde",
+   "Upper middle income",
+   9228.5,
+   1.164
+  ],
+  [
+   "Costa Rica",
+   "High income",
+   26378.5,
+   1.745
+  ],
+  [
+   "Curacao",
+   "High income",
+   27617.9,
+   8.16
+  ],
+  [
+   "Cyprus",
+   "High income",
+   51674.9,
+   5.282
+  ],
+  [
+   "Czechia",
+   "High income",
+   47558.4,
+   7.702
+  ],
+  [
+   "Germany",
+   "High income",
+   63140.2,
+   6.995
+  ],
+  [
+   "Djibouti",
+   "Lower middle income",
+   6510.7,
+   0.544
+  ],
+  [
+   "Dominica",
+   "Upper middle income",
+   18278.2,
+   2.588
+  ],
+  [
+   "Denmark",
+   "High income",
+   68993.9,
+   4.614
+  ],
+  [
+   "Dominican Republic",
+   "Upper middle income",
+   23282.5,
+   2.886
+  ],
+  [
+   "Algeria",
+   "Upper middle income",
+   15159.3,
+   4.243
+  ],
+  [
+   "Ecuador",
+   "Upper middle income",
+   14321.2,
+   2.491
+  ],
+  [
+   "Egypt, Arab Rep.",
+   "Lower middle income",
+   16691.4,
+   2.022
+  ],
+  [
+   "Spain",
+   "High income",
+   47322.6,
+   4.419
+  ],
+  [
+   "Estonia",
+   "High income",
+   41284.8,
+   6.399
+  ],
+  [
+   "Ethiopia",
+   "Low income",
+   2758.0,
+   0.141
+  ],
+  [
+   "Finland",
+   "High income",
+   56051.8,
+   5.691
+  ],
+  [
+   "Fiji",
+   "Upper middle income",
+   13194.8,
+   1.788
+  ],
+  [
+   "France",
+   "High income",
+   54296.7,
+   4.062
+  ],
+  [
+   "Faroe Islands",
+   "High income",
+   71828.4,
+   13.588
+  ],
+  [
+   "Micronesia, Fed. Sts.",
+   "Upper middle income",
+   3841.3,
+   1.301
+  ],
+  [
+   "Gabon",
+   "Upper middle income",
+   18701.4,
+   1.754
+  ],
+  [
+   "United Kingdom",
+   "High income",
+   53423.4,
+   4.475
+  ],
+  [
+   "Georgia",
+   "Upper middle income",
+   22590.5,
+   3.205
+  ],
+  [
+   "Ghana",
+   "Lower middle income",
+   6808.5,
+   0.681
+  ],
+  [
+   "Guinea",
+   "Lower middle income",
+   3904.8,
+   0.295
+  ],
+  [
+   "Gambia, The",
+   "Low income",
+   2963.6,
+   0.304
+  ],
+  [
+   "Guinea-Bissau",
+   "Low income",
+   2660.8,
+   0.17
+  ],
+  [
+   "Equatorial Guinea",
+   "Upper middle income",
+   15302.2,
+   3.486
+  ],
+  [
+   "Greece",
+   "High income",
+   36700.5,
+   5.073
+  ],
+  [
+   "Grenada",
+   "Upper middle income",
+   17093.2,
+   3.004
+  ],
+  [
+   "Greenland",
+   "High income",
+   71037.5,
+   10.882
+  ],
+  [
+   "Guatemala",
+   "Upper middle income",
+   12380.4,
+   1.148
+  ],
+  [
+   "Guyana",
+   "High income",
+   49312.4,
+   4.786
+  ],
+  [
+   "Hong Kong SAR, China",
+   "High income",
+   64387.7,
+   4.3
+  ],
+  [
+   "Honduras",
+   "Lower middle income",
+   6467.9,
+   1.195
+  ],
+  [
+   "Croatia",
+   "High income",
+   41320.3,
+   4.74
+  ],
+  [
+   "Haiti",
+   "Lower middle income",
+   2939.1,
+   0.123
+  ],
+  [
+   "Hungary",
+   "High income",
+   40333.3,
+   4.164
+  ],
+  [
+   "Indonesia",
+   "Upper middle income",
+   13889.9,
+   2.642
+  ],
+  [
+   "India",
+   "Lower middle income",
+   8870.6,
+   2.12
+  ],
+  [
+   "Ireland",
+   "High income",
+   117659.7,
+   6.424
+  ],
+  [
+   "Iran, Islamic Rep.",
+   "Upper middle income",
+   17044.8,
+   9.062
+  ],
+  [
+   "Iraq",
+   "Upper middle income",
+   13202.3,
+   5.49
+  ],
+  [
+   "Iceland",
+   "High income",
+   69268.1,
+   9.053
+  ],
+  [
+   "Israel",
+   "High income",
+   47671.2,
+   6.813
+  ],
+  [
+   "Italy",
+   "High income",
+   52842.6,
+   5.199
+  ],
+  [
+   "Jamaica",
+   "Upper middle income",
+   11398.8,
+   2.776
+  ],
+  [
+   "Jordan",
+   "Upper middle income",
+   10308.8,
+   2.19
+  ],
+  [
+   "Japan",
+   "High income",
+   47387.2,
+   7.93
+  ],
+  [
+   "Kazakhstan",
+   "Upper middle income",
+   34703.2,
+   14.068
+  ],
+  [
+   "Kenya",
+   "Lower middle income",
+   5691.8,
+   0.389
+  ],
+  [
+   "Kyrgyz Republic",
+   "Lower middle income",
+   6575.8,
+   1.49
+  ],
+  [
+   "Cambodia",
+   "Lower middle income",
+   6695.3,
+   1.514
+  ],
+  [
+   "Kiribati",
+   "Lower middle income",
+   3175.0,
+   0.553
+  ],
+  [
+   "St. Kitts and Nevis",
+   "High income",
+   30616.6,
+   5.482
+  ],
+  [
+   "Korea, Rep.",
+   "High income",
+   54029.3,
+   11.376
+  ],
+  [
+   "Kuwait",
+   "High income",
+   47790.2,
+   22.092
+  ],
+  [
+   "Lao PDR",
+   "Lower middle income",
+   8372.2,
+   3.03
+  ],
+  [
+   "Lebanon",
+   "Lower middle income",
+   11330.3,
+   2.913
+  ],
+  [
+   "Liberia",
+   "Low income",
+   1616.9,
+   0.141
+  ],
+  [
+   "Libya",
+   "Upper middle income",
+   12476.6,
+   9.437
+  ],
+  [
+   "St. Lucia",
+   "Upper middle income",
+   23636.0,
+   2.963
+  ],
+  [
+   "Sri Lanka",
+   "Upper middle income",
+   13065.1,
+   0.755
+  ],
+  [
+   "Lesotho",
+   "Lower middle income",
+   2592.5,
+   0.327
+  ],
+  [
+   "Lithuania",
+   "High income",
+   46333.9,
+   4.382
+  ],
+  [
+   "Luxembourg",
+   "High income",
+   130048.9,
+   10.259
+  ],
+  [
+   "Latvia",
+   "High income",
+   37277.7,
+   3.502
+  ],
+  [
+   "Macao SAR, China",
+   "High income",
+   104815.2,
+   1.314
+  ],
+  [
+   "Morocco",
+   "Lower middle income",
+   8915.4,
+   1.813
+  ],
+  [
+   "Moldova",
+   "Upper middle income",
+   15980.6,
+   1.665
+  ],
+  [
+   "Madagascar",
+   "Low income",
+   1629.6,
+   0.137
+  ],
+  [
+   "Maldives",
+   "Upper middle income",
+   22333.0,
+   4.423
+  ],
+  [
+   "Mexico",
+   "Upper middle income",
+   21864.9,
+   3.686
+  ],
+  [
+   "Marshall Islands",
+   "Upper middle income",
+   6774.8,
+   3.867
+  ],
+  [
+   "North Macedonia",
+   "Upper middle income",
+   23455.2,
+   3.922
+  ],
+  [
+   "Mali",
+   "Low income",
+   2861.5,
+   0.299
+  ],
+  [
+   "Malta",
+   "High income",
+   60459.8,
+   3.262
+  ],
+  [
+   "Myanmar",
+   "Lower middle income",
+   5364.1,
+   0.632
+  ],
+  [
+   "Montenegro",
+   "Upper middle income",
+   27243.4,
+   4.17
+  ],
+  [
+   "Mongolia",
+   "Upper middle income",
+   16222.9,
+   11.579
+  ],
+  [
+   "Mozambique",
+   "Low income",
+   1512.7,
+   0.29
+  ],
+  [
+   "Mauritania",
+   "Lower middle income",
+   6276.5,
+   0.999
+  ],
+  [
+   "Mauritius",
+   "Upper middle income",
+   26471.0,
+   3.55
+  ],
+  [
+   "Malawi",
+   "Low income",
+   1649.3,
+   0.088
+  ],
+  [
+   "Malaysia",
+   "Upper middle income",
+   32857.7,
+   8.205
+  ],
+  [
+   "Namibia",
+   "Lower middle income",
+   10126.2,
+   1.179
+  ],
+  [
+   "Niger",
+   "Low income",
+   1713.0,
+   0.125
+  ],
+  [
+   "Nigeria",
+   "Lower middle income",
+   7843.0,
+   0.55
+  ],
+  [
+   "Nicaragua",
+   "Lower middle income",
+   7496.5,
+   0.877
+  ],
+  [
+   "Netherlands",
+   "High income",
+   70199.0,
+   6.454
+  ],
+  [
+   "Norway",
+   "High income",
+   94365.0,
+   7.044
+  ],
+  [
+   "Nepal",
+   "Lower middle income",
+   4861.2,
+   0.517
+  ],
+  [
+   "Naoero",
+   "High income",
+   11858.5,
+   4.926
+  ],
+  [
+   "New Zealand",
+   "High income",
+   49592.6,
+   6.056
+  ],
+  [
+   "Oman",
+   "High income",
+   37793.6,
+   16.056
+  ],
+  [
+   "Pakistan",
+   "Lower middle income",
+   5418.8,
+   0.861
+  ],
+  [
+   "Panama",
+   "High income",
+   35873.0,
+   2.764
+  ],
+  [
+   "Peru",
+   "Upper middle income",
+   15342.3,
+   1.908
+  ],
+  [
+   "Philippines",
+   "Upper middle income",
+   9898.5,
+   1.416
+  ],
+  [
+   "Palau",
+   "High income",
+   16487.2,
+   12.591
+  ],
+  [
+   "Papua New Guinea",
+   "Lower middle income",
+   4206.4,
+   0.805
+  ],
+  [
+   "Poland",
+   "High income",
+   43672.8,
+   7.318
+  ],
+  [
+   "Portugal",
+   "High income",
+   41768.3,
+   3.604
+  ],
+  [
+   "Paraguay",
+   "Upper middle income",
+   15831.6,
+   1.184
+  ],
+  [
+   "West Bank and Gaza",
+   "Lower middle income",
+   5562.4,
+   0.776
+  ],
+  [
+   "Qatar",
+   "High income",
+   116159.1,
+   32.841
+  ],
+  [
+   "Romania",
+   "High income",
+   40116.7,
+   3.368
+  ],
+  [
+   "Russian Federation",
+   "High income",
+   39881.4,
+   11.925
+  ],
+  [
+   "Rwanda",
+   "Low income",
+   3168.0,
+   0.145
+  ],
+  [
+   "Saudi Arabia",
+   "High income",
+   64481.8,
+   18.435
+  ],
+  [
+   "Sudan",
+   "Low income",
+   2181.1,
+   0.254
+  ],
+  [
+   "Senegal",
+   "Lower middle income",
+   4304.8,
+   0.73
+  ],
+  [
+   "Singapore",
+   "High income",
+   130296.8,
+   8.802
+  ],
+  [
+   "Solomon Islands",
+   "Lower middle income",
+   2339.9,
+   0.682
+  ],
+  [
+   "Sierra Leone",
+   "Low income",
+   3034.9,
+   0.175
+  ],
+  [
+   "El Salvador",
+   "Upper middle income",
+   11404.3,
+   1.408
+  ],
+  [
+   "Somalia, Fed. Rep.",
+   "Low income",
+   1401.6,
+   0.073
+  ],
+  [
+   "Serbia",
+   "Upper middle income",
+   25735.1,
+   6.453
+  ],
+  [
+   "Sao Tome and Principe",
+   "Lower middle income",
+   5541.3,
+   0.635
+  ],
+  [
+   "Suriname",
+   "Upper middle income",
+   19020.9,
+   4.075
+  ],
+  [
+   "Slovak Republic",
+   "High income",
+   39501.9,
+   5.566
+  ],
+  [
+   "Slovenia",
+   "High income",
+   47986.4,
+   5.663
+  ],
+  [
+   "Sweden",
+   "High income",
+   62122.5,
+   3.472
+  ],
+  [
+   "Eswatini",
+   "Lower middle income",
+   10181.5,
+   0.926
+  ],
+  [
+   "Sint Maarten (Dutch part)",
+   "High income",
+   46571.1,
+   17.645
+  ],
+  [
+   "Seychelles",
+   "High income",
+   28713.7,
+   4.982
+  ],
+  [
+   "Turks and Caicos Islands",
+   "High income",
+   31839.4,
+   8.006
+  ],
+  [
+   "Chad",
+   "Low income",
+   2433.5,
+   0.128
+  ],
+  [
+   "Togo",
+   "Lower middle income",
+   3215.8,
+   0.342
+  ],
+  [
+   "Thailand",
+   "Upper middle income",
+   21245.3,
+   3.639
+  ],
+  [
+   "Tajikistan",
+   "Lower middle income",
+   4472.3,
+   0.966
+  ],
+  [
+   "Turkmenistan",
+   "Upper middle income",
+   17685.9,
+   11.638
+  ],
+  [
+   "Timor-Leste",
+   "Lower middle income",
+   4331.1,
+   0.461
+  ],
+  [
+   "Tonga",
+   "Upper middle income",
+   7031.3,
+   1.436
+  ],
+  [
+   "Trinidad and Tobago",
+   "High income",
+   31196.6,
+   21.36
+  ],
+  [
+   "Tunisia",
+   "Lower middle income",
+   12651.0,
+   2.38
+  ],
+  [
+   "Turkiye",
+   "Upper middle income",
+   35069.2,
+   5.1
+  ],
+  [
+   "Tuvalu",
+   "Upper middle income",
+   5315.2,
+   1.117
+  ],
+  [
+   "Tanzania",
+   "Lower middle income",
+   3620.8,
+   0.303
+  ],
+  [
+   "Uganda",
+   "Low income",
+   2791.1,
+   0.141
+  ],
+  [
+   "Ukraine",
+   "Upper middle income",
+   15917.0,
+   3.706
+  ],
+  [
+   "Uruguay",
+   "High income",
+   31101.0,
+   2.189
+  ],
+  [
+   "United States",
+   "High income",
+   74351.7,
+   14.336
+  ],
+  [
+   "Uzbekistan",
+   "Lower middle income",
+   10514.1,
+   3.477
+  ],
+  [
+   "St. Vincent and the Grenadines",
+   "Upper middle income",
+   17858.2,
+   2.459
+  ],
+  [
+   "Viet Nam",
+   "Upper middle income",
+   13534.8,
+   3.294
+  ],
+  [
+   "Vanuatu",
+   "Lower middle income",
+   3782.8,
+   0.835
+  ],
+  [
+   "Samoa",
+   "Upper middle income",
+   7384.7,
+   1.218
+  ],
+  [
+   "Kosovo",
+   "Upper middle income",
+   14240.2,
+   4.612
+  ],
+  [
+   "South Africa",
+   "Upper middle income",
+   13695.4,
+   7.004
+  ],
+  [
+   "Zambia",
+   "Lower middle income",
+   3673.5,
+   0.513
+  ],
+  [
+   "Zimbabwe",
+   "Lower middle income",
+   5218.0,
+   0.924
+  ]
+ ],
+ "q1_spearman": 0.86,
+ "q1_n": 194,
+ "q1_wealthy_low": [
+  [
+   "Macao SAR, China",
+   1.31
+  ],
+  [
+   "Malta",
+   3.26
+  ],
+  [
+   "Sweden",
+   3.47
+  ],
+  [
+   "Portugal",
+   3.6
+  ],
+  [
+   "Switzerland",
+   3.61
+  ]
+ ],
+ "q1_wealthy_high": [
+  [
+   "Qatar",
+   32.84
+  ],
+  [
+   "Bahrain",
+   24.95
+  ],
+  [
+   "Brunei Darussalam",
+   23.94
+  ],
+  [
+   "Kuwait",
+   22.09
+  ],
+  [
+   "United Arab Emirates",
+   21.11
+  ]
+ ],
+ "q2_corr": [
+  [
+   1995,
+   0.767,
+   0.898
+  ],
+  [
+   1996,
+   0.769,
+   0.902
+  ],
+  [
+   1997,
+   0.756,
+   0.906
+  ],
+  [
+   1998,
+   0.79,
+   0.908
+  ],
+  [
+   1999,
+   0.793,
+   0.917
+  ],
+  [
+   2000,
+   0.773,
+   0.917
+  ],
+  [
+   2001,
+   0.759,
+   0.924
+  ],
+  [
+   2002,
+   0.762,
+   0.923
+  ],
+  [
+   2003,
+   0.765,
+   0.918
+  ],
+  [
+   2004,
+   0.768,
+   0.919
+  ],
+  [
+   2005,
+   0.757,
+   0.921
+  ],
+  [
+   2006,
+   0.755,
+   0.922
+  ],
+  [
+   2007,
+   0.743,
+   0.921
+  ],
+  [
+   2008,
+   0.744,
+   0.916
+  ],
+  [
+   2009,
+   0.727,
+   0.915
+  ],
+  [
+   2010,
+   0.715,
+   0.914
+  ],
+  [
+   2011,
+   0.69,
+   0.905
+  ],
+  [
+   2012,
+   0.696,
+   0.907
+  ],
+  [
+   2013,
+   0.681,
+   0.905
+  ],
+  [
+   2014,
+   0.679,
+   0.902
+  ],
+  [
+   2015,
+   0.697,
+   0.901
+  ],
+  [
+   2016,
+   0.699,
+   0.9
+  ],
+  [
+   2017,
+   0.674,
+   0.893
+  ],
+  [
+   2018,
+   0.665,
+   0.887
+  ],
+  [
+   2019,
+   0.658,
+   0.883
+  ],
+  [
+   2020,
+   0.673,
+   0.887
+  ],
+  [
+   2021,
+   0.661,
+   0.879
+  ],
+  [
+   2022,
+   0.648,
+   0.875
+  ],
+  [
+   2023,
+   0.616,
+   0.861
+  ]
+ ],
+ "q2_n": 186,
+ "q2_intensity": {
+  "Low income": [
+   [
+    1995,
+    0.0518
+   ],
+   [
+    1996,
+    0.0523
+   ],
+   [
+    1997,
+    0.0515
+   ],
+   [
+    1998,
+    0.0499
+   ],
+   [
+    1999,
+    0.0472
+   ],
+   [
+    2000,
+    0.0458
+   ],
+   [
+    2001,
+    0.0479
+   ],
+   [
+    2002,
+    0.0487
+   ],
+   [
+    2003,
+    0.0497
+   ],
+   [
+    2004,
+    0.0463
+   ],
+   [
+    2005,
+    0.0423
+   ],
+   [
+    2006,
+    0.0453
+   ],
+   [
+    2007,
+    0.0492
+   ],
+   [
+    2008,
+    0.0482
+   ],
+   [
+    2009,
+    0.0476
+   ],
+   [
+    2010,
+    0.0494
+   ],
+   [
+    2011,
+    0.0527
+   ],
+   [
+    2012,
+    0.0538
+   ],
+   [
+    2013,
+    0.0556
+   ],
+   [
+    2014,
+    0.06
+   ],
+   [
+    2015,
+    0.0578
+   ],
+   [
+    2016,
+    0.0586
+   ],
+   [
+    2017,
+    0.0578
+   ],
+   [
+    2018,
+    0.0548
+   ],
+   [
+    2019,
+    0.0556
+   ],
+   [
+    2020,
+    0.0583
+   ],
+   [
+    2021,
+    0.0632
+   ],
+   [
+    2022,
+    0.066
+   ],
+   [
+    2023,
+    0.0639
+   ]
+  ],
+  "Lower middle income": [
+   [
+    1995,
+    0.1274
+   ],
+   [
+    1996,
+    0.1289
+   ],
+   [
+    1997,
+    0.1354
+   ],
+   [
+    1998,
+    0.1353
+   ],
+   [
+    1999,
+    0.1349
+   ],
+   [
+    2000,
+    0.1276
+   ],
+   [
+    2001,
+    0.1334
+   ],
+   [
+    2002,
+    0.1215
+   ],
+   [
+    2003,
+    0.1254
+   ],
+   [
+    2004,
+    0.1267
+   ],
+   [
+    2005,
+    0.1206
+   ],
+   [
+    2006,
+    0.1176
+   ],
+   [
+    2007,
+    0.1156
+   ],
+   [
+    2008,
+    0.1152
+   ],
+   [
+    2009,
+    0.1217
+   ],
+   [
+    2010,
+    0.1268
+   ],
+   [
+    2011,
+    0.1159
+   ],
+   [
+    2012,
+    0.1236
+   ],
+   [
+    2013,
+    0.1143
+   ],
+   [
+    2014,
+    0.1137
+   ],
+   [
+    2015,
+    0.1266
+   ],
+   [
+    2016,
+    0.1279
+   ],
+   [
+    2017,
+    0.126
+   ],
+   [
+    2018,
+    0.1312
+   ],
+   [
+    2019,
+    0.1287
+   ],
+   [
+    2020,
+    0.1338
+   ],
+   [
+    2021,
+    0.1331
+   ],
+   [
+    2022,
+    0.1514
+   ],
+   [
+    2023,
+    0.146
+   ]
+  ],
+  "Upper middle income": [
+   [
+    1995,
+    0.2065
+   ],
+   [
+    1996,
+    0.2084
+   ],
+   [
+    1997,
+    0.2089
+   ],
+   [
+    1998,
+    0.21
+   ],
+   [
+    1999,
+    0.2072
+   ],
+   [
+    2000,
+    0.2084
+   ],
+   [
+    2001,
+    0.2083
+   ],
+   [
+    2002,
+    0.2014
+   ],
+   [
+    2003,
+    0.2128
+   ],
+   [
+    2004,
+    0.21
+   ],
+   [
+    2005,
+    0.2097
+   ],
+   [
+    2006,
+    0.2009
+   ],
+   [
+    2007,
+    0.194
+   ],
+   [
+    2008,
+    0.1804
+   ],
+   [
+    2009,
+    0.1816
+   ],
+   [
+    2010,
+    0.1888
+   ],
+   [
+    2011,
+    0.1732
+   ],
+   [
+    2012,
+    0.1788
+   ],
+   [
+    2013,
+    0.1781
+   ],
+   [
+    2014,
+    0.1726
+   ],
+   [
+    2015,
+    0.1763
+   ],
+   [
+    2016,
+    0.1756
+   ],
+   [
+    2017,
+    0.1773
+   ],
+   [
+    2018,
+    0.1738
+   ],
+   [
+    2019,
+    0.1805
+   ],
+   [
+    2020,
+    0.1766
+   ],
+   [
+    2021,
+    0.1767
+   ],
+   [
+    2022,
+    0.1751
+   ],
+   [
+    2023,
+    0.1726
+   ]
+  ],
+  "High income": [
+   [
+    1995,
+    0.2563
+   ],
+   [
+    1996,
+    0.2669
+   ],
+   [
+    1997,
+    0.2484
+   ],
+   [
+    1998,
+    0.2399
+   ],
+   [
+    1999,
+    0.2452
+   ],
+   [
+    2000,
+    0.2272
+   ],
+   [
+    2001,
+    0.2262
+   ],
+   [
+    2002,
+    0.2253
+   ],
+   [
+    2003,
+    0.2307
+   ],
+   [
+    2004,
+    0.222
+   ],
+   [
+    2005,
+    0.2095
+   ],
+   [
+    2006,
+    0.2048
+   ],
+   [
+    2007,
+    0.1996
+   ],
+   [
+    2008,
+    0.1917
+   ],
+   [
+    2009,
+    0.1918
+   ],
+   [
+    2010,
+    0.1953
+   ],
+   [
+    2011,
+    0.1903
+   ],
+   [
+    2012,
+    0.1813
+   ],
+   [
+    2013,
+    0.1796
+   ],
+   [
+    2014,
+    0.1674
+   ],
+   [
+    2015,
+    0.1686
+   ],
+   [
+    2016,
+    0.163
+   ],
+   [
+    2017,
+    0.162
+   ],
+   [
+    2018,
+    0.1567
+   ],
+   [
+    2019,
+    0.1509
+   ],
+   [
+    2020,
+    0.1477
+   ],
+   [
+    2021,
+    0.1406
+   ],
+   [
+    2022,
+    0.1401
+   ],
+   [
+    2023,
+    0.1253
+   ]
+  ]
+ },
+ "q2_paths": {
+  "United States": [
+   [
+    1995,
+    47227.0,
+    20.249
+   ],
+   [
+    1996,
+    48441.9,
+    20.684
+   ],
+   [
+    1997,
+    49990.7,
+    20.754
+   ],
+   [
+    1998,
+    51626.5,
+    20.792
+   ],
+   [
+    1999,
+    53480.9,
+    20.819
+   ],
+   [
+    2000,
+    55045.7,
+    21.383
+   ],
+   [
+    2001,
+    55024.4,
+    20.758
+   ],
+   [
+    2002,
+    55443.2,
+    20.703
+   ],
+   [
+    2003,
+    56505.4,
+    20.704
+   ],
+   [
+    2004,
+    58139.1,
+    20.867
+   ],
+   [
+    2005,
+    59612.4,
+    20.713
+   ],
+   [
+    2006,
+    60684.3,
+    20.237
+   ],
+   [
+    2007,
+    61314.5,
+    20.266
+   ],
+   [
+    2008,
+    60806.2,
+    19.402
+   ],
+   [
+    2009,
+    58722.5,
+    17.807
+   ],
+   [
+    2010,
+    59797.1,
+    18.21
+   ],
+   [
+    2011,
+    60253.2,
+    17.618
+   ],
+   [
+    2012,
+    61142.4,
+    16.799
+   ],
+   [
+    2013,
+    61966.7,
+    17.078
+   ],
+   [
+    2014,
+    63026.9,
+    17.115
+   ],
+   [
+    2015,
+    64367.7,
+    16.455
+   ],
+   [
+    2016,
+    65026.0,
+    15.944
+   ],
+   [
+    2017,
+    66164.0,
+    15.635
+   ],
+   [
+    2018,
+    67728.4,
+    15.992
+   ],
+   [
+    2019,
+    69121.5,
+    15.506
+   ],
+   [
+    2020,
+    67406.8,
+    13.828
+   ],
+   [
+    2021,
+    71441.2,
+    14.752
+   ],
+   [
+    2022,
+    72828.7,
+    14.833
+   ],
+   [
+    2023,
+    74351.7,
+    14.336
+   ]
+  ],
+  "China": [
+   [
+    1995,
+    2807.9,
+    2.754
+   ],
+   [
+    1996,
+    3055.7,
+    2.852
+   ],
+   [
+    1997,
+    3305.8,
+    2.842
+   ],
+   [
+    1998,
+    3533.7,
+    2.695
+   ],
+   [
+    1999,
+    3774.4,
+    2.828
+   ],
+   [
+    2000,
+    4065.9,
+    2.882
+   ],
+   [
+    2001,
+    4372.4,
+    2.924
+   ],
+   [
+    2002,
+    4744.4,
+    3.201
+   ],
+   [
+    2003,
+    5191.8,
+    3.753
+   ],
+   [
+    2004,
+    5684.4,
+    4.027
+   ],
+   [
+    2005,
+    6298.3,
+    4.514
+   ],
+   [
+    2006,
+    7057.1,
+    4.949
+   ],
+   [
+    2007,
+    8013.8,
+    5.292
+   ],
+   [
+    2008,
+    8743.7,
+    5.649
+   ],
+   [
+    2009,
+    9518.7,
+    5.908
+   ],
+   [
+    2010,
+    10476.2,
+    6.427
+   ],
+   [
+    2011,
+    11404.9,
+    7.059
+   ],
+   [
+    2012,
+    12217.9,
+    7.191
+   ],
+   [
+    2013,
+    13080.9,
+    7.266
+   ],
+   [
+    2014,
+    13968.5,
+    7.241
+   ],
+   [
+    2015,
+    14857.1,
+    7.121
+   ],
+   [
+    2016,
+    15772.8,
+    7.006
+   ],
+   [
+    2017,
+    16758.0,
+    7.149
+   ],
+   [
+    2018,
+    17807.0,
+    7.355
+   ],
+   [
+    2019,
+    18820.6,
+    7.499
+   ],
+   [
+    2020,
+    19215.1,
+    7.624
+   ],
+   [
+    2021,
+    20843.3,
+    7.925
+   ],
+   [
+    2022,
+    21499.3,
+    8.206
+   ],
+   [
+    2023,
+    22687.3,
+    8.648
+   ]
+  ],
+  "India": [
+   [
+    1995,
+    2469.4,
+    0.798
+   ],
+   [
+    1996,
+    2603.2,
+    0.847
+   ],
+   [
+    1997,
+    2655.9,
+    0.866
+   ],
+   [
+    1998,
+    2766.1,
+    0.867
+   ],
+   [
+    1999,
+    2954.1,
+    0.908
+   ],
+   [
+    2000,
+    3010.4,
+    0.907
+   ],
+   [
+    2001,
+    3097.2,
+    0.9
+   ],
+   [
+    2002,
+    3157.3,
+    0.905
+   ],
+   [
+    2003,
+    3346.9,
+    0.917
+   ],
+   [
+    2004,
+    3551.0,
+    0.955
+   ],
+   [
+    2005,
+    3770.4,
+    1.023
+   ],
+   [
+    2006,
+    4011.1,
+    1.103
+   ],
+   [
+    2007,
+    4253.8,
+    1.171
+   ],
+   [
+    2008,
+    4322.5,
+    1.234
+   ],
+   [
+    2009,
+    4595.4,
+    1.317
+   ],
+   [
+    2010,
+    4913.9,
+    1.35
+   ],
+   [
+    2011,
+    5098.7,
+    1.4
+   ],
+   [
+    2012,
+    5303.5,
+    1.507
+   ],
+   [
+    2013,
+    5567.5,
+    1.541
+   ],
+   [
+    2014,
+    5905.1,
+    1.636
+   ],
+   [
+    2015,
+    6301.7,
+    1.679
+   ],
+   [
+    2016,
+    6741.1,
+    1.749
+   ],
+   [
+    2017,
+    7116.0,
+    1.783
+   ],
+   [
+    2018,
+    7492.6,
+    1.886
+   ],
+   [
+    2019,
+    7702.2,
+    1.877
+   ],
+   [
+    2020,
+    7186.9,
+    1.725
+   ],
+   [
+    2021,
+    7818.7,
+    1.888
+   ],
+   [
+    2022,
+    8347.4,
+    1.979
+   ],
+   [
+    2023,
+    8870.6,
+    2.12
+   ]
+  ],
+  "United Kingdom": [
+   [
+    1995,
+    37200.4,
+    9.735
+   ],
+   [
+    1996,
+    38076.1,
+    10.065
+   ],
+   [
+    1997,
+    39831.4,
+    9.628
+   ],
+   [
+    1998,
+    41004.8,
+    9.698
+   ],
+   [
+    1999,
+    42071.7,
+    9.546
+   ],
+   [
+    2000,
+    43818.3,
+    9.635
+   ],
+   [
+    2001,
+    44693.7,
+    9.749
+   ],
+   [
+    2002,
+    45265.5,
+    9.41
+   ],
+   [
+    2003,
+    46505.3,
+    9.556
+   ],
+   [
+    2004,
+    47317.0,
+    9.53
+   ],
+   [
+    2005,
+    48304.7,
+    9.412
+   ],
+   [
+    2006,
+    49001.0,
+    9.301
+   ],
+   [
+    2007,
+    50045.9,
+    9.093
+   ],
+   [
+    2008,
+    49629.0,
+    8.785
+   ],
+   [
+    2009,
+    46995.5,
+    7.905
+   ],
+   [
+    2010,
+    47682.7,
+    8.125
+   ],
+   [
+    2011,
+    47714.3,
+    7.396
+   ],
+   [
+    2012,
+    48099.7,
+    7.622
+   ],
+   [
+    2013,
+    48600.5,
+    7.418
+   ],
+   [
+    2014,
+    49763.2,
+    6.765
+   ],
+   [
+    2015,
+    50462.8,
+    6.461
+   ],
+   [
+    2016,
+    51168.3,
+    6.062
+   ],
+   [
+    2017,
+    52429.1,
+    5.838
+   ],
+   [
+    2018,
+    52983.0,
+    5.689
+   ],
+   [
+    2019,
+    53374.1,
+    5.435
+   ],
+   [
+    2020,
+    47930.5,
+    4.844
+   ],
+   [
+    2021,
+    51840.4,
+    5.064
+   ],
+   [
+    2022,
+    53979.8,
+    4.553
+   ],
+   [
+    2023,
+    53423.4,
+    4.475
+   ]
+  ],
+  "Sweden": [
+   [
+    1995,
+    40385.2,
+    6.728
+   ],
+   [
+    1996,
+    41008.4,
+    7.156
+   ],
+   [
+    1997,
+    42241.1,
+    6.587
+   ],
+   [
+    1998,
+    44010.1,
+    6.632
+   ],
+   [
+    1999,
+    45823.3,
+    6.308
+   ],
+   [
+    2000,
+    47868.5,
+    6.179
+   ],
+   [
+    2001,
+    48389.8,
+    6.265
+   ],
+   [
+    2002,
+    49331.2,
+    6.339
+   ],
+   [
+    2003,
+    50072.5,
+    6.382
+   ],
+   [
+    2004,
+    51960.5,
+    6.27
+   ],
+   [
+    2005,
+    53198.7,
+    5.951
+   ],
+   [
+    2006,
+    55373.9,
+    5.903
+   ],
+   [
+    2007,
+    56737.4,
+    5.776
+   ],
+   [
+    2008,
+    55777.4,
+    5.501
+   ],
+   [
+    2009,
+    52950.7,
+    5.066
+   ],
+   [
+    2010,
+    55520.4,
+    5.65
+   ],
+   [
+    2011,
+    56846.1,
+    5.193
+   ],
+   [
+    2012,
+    56193.3,
+    4.892
+   ],
+   [
+    2013,
+    56353.1,
+    4.694
+   ],
+   [
+    2014,
+    57077.7,
+    4.469
+   ],
+   [
+    2015,
+    58955.6,
+    4.414
+   ],
+   [
+    2016,
+    59460.3,
+    4.359
+   ],
+   [
+    2017,
+    59769.0,
+    4.205
+   ],
+   [
+    2018,
+    60124.6,
+    4.112
+   ],
+   [
+    2019,
+    61070.5,
+    3.964
+   ],
+   [
+    2020,
+    59458.3,
+    3.535
+   ],
+   [
+    2021,
+    62190.9,
+    3.701
+   ],
+   [
+    2022,
+    62544.5,
+    3.564
+   ],
+   [
+    2023,
+    62122.5,
+    3.472
+   ]
+  ],
+  "South Africa": [
+   [
+    1995,
+    10318.8,
+    8.147
+   ],
+   [
+    1996,
+    10623.9,
+    8.083
+   ],
+   [
+    1997,
+    10770.3,
+    8.449
+   ],
+   [
+    1998,
+    10693.7,
+    8.183
+   ],
+   [
+    1999,
+    10831.7,
+    8.042
+   ],
+   [
+    2000,
+    11183.8,
+    8.043
+   ],
+   [
+    2001,
+    11387.5,
+    7.836
+   ],
+   [
+    2002,
+    11697.6,
+    7.45
+   ],
+   [
+    2003,
+    11923.1,
+    8.372
+   ],
+   [
+    2004,
+    12341.2,
+    9.197
+   ],
+   [
+    2005,
+    12861.6,
+    8.434
+   ],
+   [
+    2006,
+    13444.2,
+    8.961
+   ],
+   [
+    2007,
+    14016.2,
+    9.227
+   ],
+   [
+    2008,
+    14297.7,
+    9.7
+   ],
+   [
+    2009,
+    13910.7,
+    9.197
+   ],
+   [
+    2010,
+    14165.0,
+    8.985
+   ],
+   [
+    2011,
+    14434.3,
+    9.005
+   ],
+   [
+    2012,
+    14563.8,
+    8.629
+   ],
+   [
+    2013,
+    14681.1,
+    8.39
+   ],
+   [
+    2014,
+    14643.3,
+    8.712
+   ],
+   [
+    2015,
+    14541.7,
+    8.109
+   ],
+   [
+    2016,
+    14501.3,
+    7.99
+   ],
+   [
+    2017,
+    14573.6,
+    7.696
+   ],
+   [
+    2018,
+    14553.6,
+    7.8
+   ],
+   [
+    2019,
+    14352.7,
+    7.953
+   ],
+   [
+    2020,
+    13250.6,
+    7.311
+   ],
+   [
+    2021,
+    13682.0,
+    7.426
+   ],
+   [
+    2022,
+    13767.5,
+    6.791
+   ],
+   [
+    2023,
+    13695.4,
+    7.004
+   ]
+  ]
+ },
+ "q2_ends": {
+  "United States": {
+   "gdp_pc_change_pct": 57.4,
+   "co2_pc_change_pct": -29.2,
+   "intensity_change_pct": -54.5
+  },
+  "China": {
+   "gdp_pc_change_pct": 708.0,
+   "co2_pc_change_pct": 214.0,
+   "intensity_change_pct": -61.3
+  },
+  "India": {
+   "gdp_pc_change_pct": 259.2,
+   "co2_pc_change_pct": 165.7,
+   "intensity_change_pct": -26.1
+  },
+  "United Kingdom": {
+   "gdp_pc_change_pct": 43.6,
+   "co2_pc_change_pct": -54.0,
+   "intensity_change_pct": -68.0
+  },
+  "Sweden": {
+   "gdp_pc_change_pct": 53.8,
+   "co2_pc_change_pct": -48.4,
+   "intensity_change_pct": -66.4
+  },
+  "South Africa": {
+   "gdp_pc_change_pct": 32.7,
+   "co2_pc_change_pct": -14.0,
+   "intensity_change_pct": -35.2
+  }
+ },
+ "q3_counts": {
+  "Absolute decoupling": 37,
+  "Relative decoupling": 83,
+  "Coupled growth": 63,
+  "Contraction or stagnation": 2
+ },
+ "q3_n": 185,
+ "q3_by_income": {
+  "Low income": {
+   "Absolute decoupling": 0,
+   "Relative decoupling": 6,
+   "Coupled growth": 13,
+   "Contraction or stagnation": 0
+  },
+  "Lower middle income": {
+   "Absolute decoupling": 0,
+   "Relative decoupling": 22,
+   "Coupled growth": 22,
+   "Contraction or stagnation": 0
+  },
+  "Upper middle income": {
+   "Absolute decoupling": 6,
+   "Relative decoupling": 29,
+   "Coupled growth": 20,
+   "Contraction or stagnation": 1
+  },
+  "High income": {
+   "Absolute decoupling": 31,
+   "Relative decoupling": 26,
+   "Coupled growth": 8,
+   "Contraction or stagnation": 1
+  }
+ },
+ "q3_waffle": [
+  [
+   "Austria",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Belgium",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Bermuda",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Bulgaria",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Czechia",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Denmark",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Estonia",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Finland",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "France",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Germany",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Greece",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Hungary",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Ireland",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Italy",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Japan",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Latvia",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Lithuania",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Luxembourg",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Macao SAR, China",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Malta",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Netherlands",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Poland",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Portugal",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Romania",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Slovak Republic",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Slovenia",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Spain",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Sweden",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Switzerland",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "United Kingdom",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "United States",
+   "High income",
+   "Absolute decoupling"
+  ],
+  [
+   "Belarus",
+   "Upper middle income",
+   "Absolute decoupling"
+  ],
+  [
+   "Gabon",
+   "Upper middle income",
+   "Absolute decoupling"
+  ],
+  [
+   "Jamaica",
+   "Upper middle income",
+   "Absolute decoupling"
+  ],
+  [
+   "Micronesia, Fed. Sts.",
+   "Upper middle income",
+   "Absolute decoupling"
+  ],
+  [
+   "Moldova",
+   "Upper middle income",
+   "Absolute decoupling"
+  ],
+  [
+   "North Macedonia",
+   "Upper middle income",
+   "Absolute decoupling"
+  ],
+  [
+   "Naoero",
+   "High income",
+   "Contraction or stagnation"
+  ],
+  [
+   "Ukraine",
+   "Upper middle income",
+   "Contraction or stagnation"
+  ],
+  [
+   "Antigua and Barbuda",
+   "High income",
+   "Coupled growth"
+  ],
+  [
+   "Barbados",
+   "High income",
+   "Coupled growth"
+  ],
+  [
+   "Brunei Darussalam",
+   "High income",
+   "Coupled growth"
+  ],
+  [
+   "Oman",
+   "High income",
+   "Coupled growth"
+  ],
+  [
+   "Palau",
+   "High income",
+   "Coupled growth"
+  ],
+  [
+   "Seychelles",
+   "High income",
+   "Coupled growth"
+  ],
+  [
+   "St. Kitts and Nevis",
+   "High income",
+   "Coupled growth"
+  ],
+  [
+   "United Arab Emirates",
+   "High income",
+   "Coupled growth"
+  ],
+  [
+   "Burkina Faso",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Burundi",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Central African Republic",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Chad",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Gambia, The",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Guinea-Bissau",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Madagascar",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Mali",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Mozambique",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Niger",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Sierra Leone",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Sudan",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Uganda",
+   "Low income",
+   "Coupled growth"
+  ],
+  [
+   "Bangladesh",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Benin",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Bhutan",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Bolivia",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Cambodia",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Comoros",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Congo, Rep.",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Ghana",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Guinea",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Haiti",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Kiribati",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Lao PDR",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Mauritania",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Nepal",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Papua New Guinea",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Sao Tome and Principe",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Senegal",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Solomon Islands",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Tanzania",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Vanuatu",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "West Bank and Gaza",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Zambia",
+   "Lower middle income",
+   "Coupled growth"
+  ],
+  [
+   "Bosnia and Herzegovina",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Dominica",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "El Salvador",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Fiji",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Georgia",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Grenada",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Guatemala",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Indonesia",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Iran, Islamic Rep.",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Libya",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Maldives",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Marshall Islands",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Mongolia",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Samoa",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Sri Lanka",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "St. Lucia",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "St. Vincent and the Grenadines",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Tonga",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Tuvalu",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Viet Nam",
+   "Upper middle income",
+   "Coupled growth"
+  ],
+  [
+   "Andorra",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Aruba",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Australia",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Bahamas, The",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Bahrain",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Canada",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Chile",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Costa Rica",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Croatia",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Cyprus",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Greenland",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Guyana",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Hong Kong SAR, China",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Iceland",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Israel",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Korea, Rep.",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Kuwait",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "New Zealand",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Norway",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Panama",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Qatar",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Russian Federation",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Saudi Arabia",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Singapore",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Trinidad and Tobago",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Uruguay",
+   "High income",
+   "Relative decoupling"
+  ],
+  [
+   "Congo, Dem. Rep.",
+   "Low income",
+   "Relative decoupling"
+  ],
+  [
+   "Ethiopia",
+   "Low income",
+   "Relative decoupling"
+  ],
+  [
+   "Liberia",
+   "Low income",
+   "Relative decoupling"
+  ],
+  [
+   "Malawi",
+   "Low income",
+   "Relative decoupling"
+  ],
+  [
+   "Rwanda",
+   "Low income",
+   "Relative decoupling"
+  ],
+  [
+   "Somalia, Fed. Rep.",
+   "Low income",
+   "Relative decoupling"
+  ],
+  [
+   "Angola",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Cameroon",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Cote d'Ivoire",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Egypt, Arab Rep.",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Eswatini",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Honduras",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "India",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Kenya",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Kyrgyz Republic",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Lebanon",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Lesotho",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Morocco",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Myanmar",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Namibia",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Nicaragua",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Nigeria",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Pakistan",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Tajikistan",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Togo",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Tunisia",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Uzbekistan",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Zimbabwe",
+   "Lower middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Albania",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Algeria",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Argentina",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Armenia",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Azerbaijan",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Belize",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Botswana",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Brazil",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Cabo Verde",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "China",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Colombia",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Dominican Republic",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Ecuador",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Equatorial Guinea",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Iraq",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Jordan",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Kazakhstan",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Malaysia",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Mauritius",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Mexico",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Paraguay",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Peru",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Philippines",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Serbia",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "South Africa",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Suriname",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Thailand",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Turkiye",
+   "Upper middle income",
+   "Relative decoupling"
+  ],
+  [
+   "Turkmenistan",
+   "Upper middle income",
+   "Relative decoupling"
+  ]
+ ],
+ "q3_top_cut": [
+  [
+   "Denmark",
+   -55.5,
+   54.8
+  ],
+  [
+   "Moldova",
+   -55.4,
+   106.9
+  ],
+  [
+   "Estonia",
+   -51.5,
+   167.7
+  ],
+  [
+   "Romania",
+   -48.8,
+   126.8
+  ],
+  [
+   "United Kingdom",
+   -45.7,
+   69.6
+  ],
+  [
+   "Finland",
+   -45.2,
+   65.3
+  ],
+  [
+   "Bulgaria",
+   -40.4,
+   86.6
+  ],
+  [
+   "Greece",
+   -40.2,
+   30.8
+  ]
+ ],
+ "q4_median_pp": {
+  "Absolute decoupling": 14.51,
+  "Relative decoupling": 2.13,
+  "Coupled growth": 0.0,
+  "Contraction or stagnation": NaN
+ },
+ "q4_n_by_type": {
+  "Absolute decoupling": 46,
+  "Relative decoupling": 77,
+  "Coupled growth": 54,
+  "Contraction or stagnation": 0
+ },
+ "q4_n": 177,
+ "q5_n": 117,
+ "q5_prod_abs": 31,
+ "q5_cons_abs": 25,
+ "q5_lost": [
+  [
+   "Belgium",
+   -32.9,
+   54.7
+  ],
+  [
+   "Belarus",
+   -8.7,
+   72.0
+  ],
+  [
+   "Switzerland",
+   -26.3,
+   30.6
+  ],
+  [
+   "Ireland",
+   -7.1,
+   4.1
+  ],
+  [
+   "Latvia",
+   -27.8,
+   8.8
+  ],
+  [
+   "Malta",
+   -29.1,
+   269.3
+  ],
+  [
+   "United States",
+   -9.3,
+   0.8
+  ]
+ ],
+ "q5_net_import_n": 119,
+ "q5_net_import_by_income": {
+  "Low income": 15.6,
+  "Lower middle income": -333.1,
+  "Upper middle income": -1545.7,
+  "High income": 1784.6
+ },
+ "q6_clusters": {
+  "0": {
+   "n": 23,
+   "gdp_change_pct": 241.2,
+   "co2_change_pct": 240.8,
+   "low_carbon_change_pp": 2.01,
+   "examples": [
+    "Guyana",
+    "China",
+    "Armenia",
+    "Georgia",
+    "Myanmar",
+    "Azerbaijan"
+   ],
+   "income": {
+    "Low income": 2,
+    "Lower middle income": 9,
+    "Upper middle income": 10,
+    "High income": 2
+   }
+  },
+  "1": {
+   "n": 64,
+   "gdp_change_pct": 51.5,
+   "co2_change_pct": 7.0,
+   "low_carbon_change_pp": 26.12,
+   "examples": [
+    "Romania",
+    "Bulgaria",
+    "Latvia",
+    "Belarus",
+    "Turkiye",
+    "Poland"
+   ],
+   "income": {
+    "Low income": 6,
+    "Lower middle income": 13,
+    "Upper middle income": 10,
+    "High income": 35
+   }
+  },
+  "2": {
+   "n": 92,
+   "gdp_change_pct": 45.5,
+   "co2_change_pct": 48.2,
+   "low_carbon_change_pp": -5.68,
+   "examples": [
+    "Bosnia and Herzegovina",
+    "Panama",
+    "Serbia",
+    "Indonesia",
+    "Mozambique",
+    "Philippines"
+   ],
+   "income": {
+    "Low income": 12,
+    "Lower middle income": 21,
+    "Upper middle income": 32,
+    "High income": 27
+   }
+  }
+ },
+ "q6_points": [
+  [
+   "Aruba",
+   1,
+   13.7,
+   -69.8
+  ],
+  [
+   "Afghanistan",
+   1,
+   22.6,
+   371.7
+  ],
+  [
+   "Angola",
+   1,
+   26.5,
+   -38.1
+  ],
+  [
+   "Albania",
+   0,
+   211.5,
+   65.4
+  ],
+  [
+   "United Arab Emirates",
+   1,
+   -26.4,
+   -34.0
+  ],
+  [
+   "Argentina",
+   2,
+   22.2,
+   5.7
+  ],
+  [
+   "Armenia",
+   0,
+   322.8,
+   120.5
+  ],
+  [
+   "Antigua and Barbuda",
+   2,
+   12.4,
+   37.5
+  ],
+  [
+   "Australia",
+   1,
+   34.6,
+   -20.2
+  ],
+  [
+   "Austria",
+   1,
+   20.6,
+   -24.6
+  ],
+  [
+   "Azerbaijan",
+   0,
+   276.7,
+   10.2
+  ],
+  [
+   "Burundi",
+   2,
+   0.3,
+   93.1
+  ],
+  [
+   "Belgium",
+   1,
+   24.9,
+   -41.6
+  ],
+  [
+   "Benin",
+   2,
+   46.7,
+   141.2
+  ],
+  [
+   "Burkina Faso",
+   2,
+   74.0,
+   305.3
+  ],
+  [
+   "Bangladesh",
+   0,
+   203.8,
+   212.4
+  ],
+  [
+   "Bulgaria",
+   1,
+   163.2,
+   -10.7
+  ],
+  [
+   "Bahrain",
+   2,
+   -0.3,
+   -14.3
+  ],
+  [
+   "Bahamas, The",
+   2,
+   1.8,
+   -1.1
+  ],
+  [
+   "Bosnia and Herzegovina",
+   2,
+   152.9,
+   84.0
+  ],
+  [
+   "Belarus",
+   1,
+   148.4,
+   11.0
+  ],
+  [
+   "Belize",
+   1,
+   8.9,
+   15.7
+  ],
+  [
+   "Bermuda",
+   2,
+   4.3,
+   -7.5
+  ],
+  [
+   "Bolivia",
+   2,
+   55.0,
+   110.6
+  ],
+  [
+   "Brazil",
+   2,
+   36.2,
+   17.6
+  ],
+  [
+   "Barbados",
+   2,
+   -2.1,
+   -8.0
+  ],
+  [
+   "Brunei Darussalam",
+   2,
+   -23.6,
+   30.1
+  ],
+  [
+   "Bhutan",
+   0,
+   176.3,
+   233.2
+  ],
+  [
+   "Botswana",
+   2,
+   43.6,
+   40.7
+  ],
+  [
+   "Central African Republic",
+   1,
+   -9.1,
+   159.4
+  ],
+  [
+   "Canada",
+   2,
+   20.0,
+   -25.1
+  ],
+  [
+   "Switzerland",
+   2,
+   24.0,
+   -40.6
+  ],
+  [
+   "Chile",
+   1,
+   68.9,
+   1.2
+  ],
+  [
+   "China",
+   0,
+   458.0,
+   200.1
+  ],
+  [
+   "Cote d'Ivoire",
+   2,
+   34.8,
+   39.3
+  ],
+  [
+   "Cameroon",
+   2,
+   27.5,
+   -21.4
+  ],
+  [
+   "Congo, Dem. Rep.",
+   2,
+   58.9,
+   23.5
+  ],
+  [
+   "Congo, Rep.",
+   2,
+   -18.5,
+   -7.6
+  ],
+  [
+   "Colombia",
+   2,
+   70.2,
+   33.6
+  ],
+  [
+   "Comoros",
+   2,
+   20.2,
+   251.8
+  ],
+  [
+   "Cabo Verde",
+   1,
+   104.6,
+   75.6
+  ],
+  [
+   "Costa Rica",
+   2,
+   88.1,
+   26.5
+  ],
+  [
+   "Cyprus",
+   1,
+   43.1,
+   -29.6
+  ],
+  [
+   "Czechia",
+   1,
+   61.6,
+   -38.1
+  ],
+  [
+   "Germany",
+   1,
+   26.4,
+   -36.4
+  ],
+  [
+   "Dominica",
+   2,
+   30.1,
+   72.9
+  ],
+  [
+   "Denmark",
+   1,
+   19.8,
+   -54.6
+  ],
+  [
+   "Dominican Republic",
+   1,
+   113.7,
+   30.8
+  ],
+  [
+   "Algeria",
+   2,
+   31.2,
+   54.5
+  ],
+  [
+   "Ecuador",
+   2,
+   56.0,
+   49.2
+  ],
+  [
+   "Egypt, Arab Rep.",
+   2,
+   67.2,
+   2.5
+  ],
+  [
+   "Spain",
+   1,
+   18.5,
+   -41.4
+  ],
+  [
+   "Estonia",
+   1,
+   101.1,
+   -42.2
+  ],
+  [
+   "Ethiopia",
+   0,
+   240.4,
+   166.0
+  ],
+  [
+   "Finland",
+   1,
+   19.3,
+   -48.3
+  ],
+  [
+   "Fiji",
+   2,
+   45.5,
+   82.1
+  ],
+  [
+   "France",
+   2,
+   18.2,
+   -40.8
+  ],
+  [
+   "Gabon",
+   2,
+   -13.9,
+   -63.7
+  ],
+  [
+   "United Kingdom",
+   1,
+   21.9,
+   -53.6
+  ],
+  [
+   "Georgia",
+   0,
+   295.9,
+   207.0
+  ],
+  [
+   "Ghana",
+   2,
+   104.6,
+   146.7
+  ],
+  [
+   "Guinea",
+   1,
+   65.6,
+   70.5
+  ],
+  [
+   "Gambia, The",
+   2,
+   11.5,
+   60.8
+  ],
+  [
+   "Guinea-Bissau",
+   2,
+   34.7,
+   304.8
+  ],
+  [
+   "Equatorial Guinea",
+   2,
+   30.0,
+   -9.4
+  ],
+  [
+   "Greece",
+   1,
+   16.9,
+   -46.9
+  ],
+  [
+   "Grenada",
+   2,
+   47.0,
+   72.7
+  ],
+  [
+   "Greenland",
+   1,
+   57.9,
+   -8.3
+  ],
+  [
+   "Guatemala",
+   1,
+   41.2,
+   37.5
+  ],
+  [
+   "Guyana",
+   0,
+   514.5,
+   108.5
+  ],
+  [
+   "Hong Kong SAR, China",
+   2,
+   61.6,
+   -27.5
+  ],
+  [
+   "Honduras",
+   2,
+   41.2,
+   56.4
+  ],
+  [
+   "Croatia",
+   1,
+   94.0,
+   4.3
+  ],
+  [
+   "Haiti",
+   2,
+   -9.2,
+   -37.9
+  ],
+  [
+   "Hungary",
+   1,
+   82.4,
+   -27.1
+  ],
+  [
+   "Indonesia",
+   2,
+   129.3,
+   101.8
+  ],
+  [
+   "India",
+   0,
+   194.7,
+   133.7
+  ],
+  [
+   "Ireland",
+   1,
+   119.6,
+   -46.1
+  ],
+  [
+   "Iran, Islamic Rep.",
+   2,
+   46.4,
+   66.2
+  ],
+  [
+   "Iraq",
+   2,
+   3.9,
+   58.6
+  ],
+  [
+   "Iceland",
+   2,
+   37.9,
+   -13.2
+  ],
+  [
+   "Israel",
+   1,
+   43.2,
+   -31.9
+  ],
+  [
+   "Italy",
+   1,
+   4.9,
+   -36.6
+  ],
+  [
+   "Jamaica",
+   2,
+   17.9,
+   -30.1
+  ],
+  [
+   "Jordan",
+   1,
+   17.4,
+   -23.6
+  ],
+  [
+   "Japan",
+   2,
+   19.3,
+   -20.0
+  ],
+  [
+   "Kazakhstan",
+   0,
+   168.3,
+   53.4
+  ],
+  [
+   "Kenya",
+   1,
+   51.5,
+   13.4
+  ],
+  [
+   "Kyrgyz Republic",
+   2,
+   80.7,
+   62.8
+  ],
+  [
+   "Cambodia",
+   0,
+   248.3,
+   840.4
+  ],
+  [
+   "Kiribati",
+   1,
+   27.9,
+   33.9
+  ],
+  [
+   "St. Kitts and Nevis",
+   2,
+   54.3,
+   44.1
+  ],
+  [
+   "Korea, Rep.",
+   2,
+   104.6,
+   20.9
+  ],
+  [
+   "Kuwait",
+   2,
+   -21.1,
+   -23.8
+  ],
+  [
+   "Lao PDR",
+   0,
+   188.8,
+   1602.2
+  ],
+  [
+   "Lebanon",
+   1,
+   -2.1,
+   -18.4
+  ],
+  [
+   "Liberia",
+   1,
+   -13.4,
+   0.0
+  ],
+  [
+   "Libya",
+   2,
+   -29.7,
+   -7.8
+  ],
+  [
+   "St. Lucia",
+   2,
+   26.8,
+   36.5
+  ],
+  [
+   "Sri Lanka",
+   2,
+   103.2,
+   44.1
+  ],
+  [
+   "Lithuania",
+   0,
+   193.7,
+   29.5
+  ],
+  [
+   "Luxembourg",
+   1,
+   13.9,
+   -48.6
+  ],
+  [
+   "Latvia",
+   1,
+   156.1,
+   17.2
+  ],
+  [
+   "Macao SAR, China",
+   1,
+   87.2,
+   -62.9
+  ],
+  [
+   "Morocco",
+   1,
+   74.8,
+   54.4
+  ],
+  [
+   "Moldova",
+   0,
+   179.0,
+   96.3
+  ],
+  [
+   "Madagascar",
+   2,
+   -4.2,
+   14.2
+  ],
+  [
+   "Maldives",
+   2,
+   62.6,
+   176.8
+  ],
+  [
+   "Mexico",
+   2,
+   6.8,
+   -6.8
+  ],
+  [
+   "North Macedonia",
+   1,
+   95.7,
+   -5.1
+  ],
+  [
+   "Mali",
+   2,
+   30.8,
+   225.0
+  ],
+  [
+   "Malta",
+   1,
+   94.6,
+   -47.1
+  ],
+  [
+   "Myanmar",
+   0,
+   294.4,
+   179.6
+  ],
+  [
+   "Mongolia",
+   0,
+   178.8,
+   282.4
+  ],
+  [
+   "Mozambique",
+   2,
+   112.5,
+   267.1
+  ],
+  [
+   "Mauritania",
+   1,
+   25.3,
+   132.9
+  ],
+  [
+   "Mauritius",
+   2,
+   97.9,
+   59.1
+  ],
+  [
+   "Malawi",
+   2,
+   33.1,
+   14.3
+  ],
+  [
+   "Malaysia",
+   2,
+   77.3,
+   48.9
+  ],
+  [
+   "Namibia",
+   2,
+   28.9,
+   24.0
+  ],
+  [
+   "Niger",
+   2,
+   43.0,
+   127.3
+  ],
+  [
+   "Nigeria",
+   2,
+   60.4,
+   -28.6
+  ],
+  [
+   "Nicaragua",
+   1,
+   53.7,
+   17.9
+  ],
+  [
+   "Netherlands",
+   1,
+   25.3,
+   -39.7
+  ],
+  [
+   "Norway",
+   2,
+   22.9,
+   -24.9
+  ],
+  [
+   "Nepal",
+   0,
+   107.7,
+   320.3
+  ],
+  [
+   "Naoero",
+   2,
+   34.1,
+   -42.9
+  ],
+  [
+   "New Zealand",
+   1,
+   37.8,
+   -27.6
+  ],
+  [
+   "Oman",
+   2,
+   -10.2,
+   52.3
+  ],
+  [
+   "Pakistan",
+   1,
+   53.4,
+   27.9
+  ],
+  [
+   "Panama",
+   2,
+   146.2,
+   46.9
+  ],
+  [
+   "Peru",
+   2,
+   100.1,
+   76.2
+  ],
+  [
+   "Philippines",
+   2,
+   108.8,
+   57.7
+  ],
+  [
+   "Papua New Guinea",
+   2,
+   26.4,
+   51.6
+  ],
+  [
+   "Poland",
+   1,
+   135.2,
+   -11.8
+  ],
+  [
+   "Portugal",
+   1,
+   19.1,
+   -43.4
+  ],
+  [
+   "Paraguay",
+   2,
+   58.4,
+   67.2
+  ],
+  [
+   "West Bank and Gaza",
+   1,
+   23.0,
+   46.4
+  ],
+  [
+   "Qatar",
+   2,
+   18.5,
+   -42.2
+  ],
+  [
+   "Romania",
+   1,
+   170.1,
+   -20.3
+  ],
+  [
+   "Russian Federation",
+   2,
+   98.4,
+   17.8
+  ],
+  [
+   "Rwanda",
+   0,
+   200.2,
+   130.2
+  ],
+  [
+   "Saudi Arabia",
+   2,
+   15.2,
+   0.6
+  ],
+  [
+   "Sudan",
+   1,
+   -39.0,
+   28.9
+  ],
+  [
+   "Senegal",
+   1,
+   39.2,
+   84.8
+  ],
+  [
+   "Singapore",
+   2,
+   89.1,
+   -6.0
+  ],
+  [
+   "Solomon Islands",
+   2,
+   2.8,
+   28.2
+  ],
+  [
+   "Sierra Leone",
+   1,
+   53.2,
+   182.3
+  ],
+  [
+   "El Salvador",
+   1,
+   51.1,
+   47.4
+  ],
+  [
+   "Somalia, Fed. Rep.",
+   1,
+   99.4,
+   25.9
+  ],
+  [
+   "Serbia",
+   2,
+   131.7,
+   25.5
+  ],
+  [
+   "Sao Tome and Principe",
+   2,
+   43.8,
+   78.4
+  ],
+  [
+   "Suriname",
+   2,
+   17.3,
+   -12.2
+  ],
+  [
+   "Slovak Republic",
+   1,
+   115.4,
+   -27.3
+  ],
+  [
+   "Slovenia",
+   1,
+   59.6,
+   -25.3
+  ],
+  [
+   "Sweden",
+   2,
+   29.8,
+   -43.8
+  ],
+  [
+   "Eswatini",
+   2,
+   66.7,
+   -20.0
+  ],
+  [
+   "Seychelles",
+   1,
+   39.2,
+   28.8
+  ],
+  [
+   "Chad",
+   2,
+   61.5,
+   120.7
+  ],
+  [
+   "Togo",
+   2,
+   38.5,
+   23.0
+  ],
+  [
+   "Thailand",
+   2,
+   82.8,
+   39.4
+  ],
+  [
+   "Tajikistan",
+   0,
+   227.6,
+   171.3
+  ],
+  [
+   "Turkmenistan",
+   0,
+   249.2,
+   35.5
+  ],
+  [
+   "Tonga",
+   1,
+   21.0,
+   49.1
+  ],
+  [
+   "Trinidad and Tobago",
+   2,
+   58.9,
+   15.8
+  ],
+  [
+   "Tunisia",
+   2,
+   38.5,
+   18.7
+  ],
+  [
+   "Turkiye",
+   1,
+   136.0,
+   43.0
+  ],
+  [
+   "Tanzania",
+   2,
+   96.8,
+   304.0
+  ],
+  [
+   "Uganda",
+   2,
+   87.7,
+   147.4
+  ],
+  [
+   "Uruguay",
+   2,
+   65.9,
+   34.9
+  ],
+  [
+   "United States",
+   1,
+   35.1,
+   -33.0
+  ],
+  [
+   "Uzbekistan",
+   0,
+   206.5,
+   -30.5
+  ],
+  [
+   "St. Vincent and the Grenadines",
+   2,
+   78.6,
+   95.5
+  ],
+  [
+   "Viet Nam",
+   0,
+   211.2,
+   369.9
+  ],
+  [
+   "Vanuatu",
+   1,
+   -0.6,
+   69.7
+  ],
+  [
+   "Samoa",
+   2,
+   59.2,
+   55.0
+  ],
+  [
+   "South Africa",
+   2,
+   22.5,
+   -12.9
+  ],
+  [
+   "Zambia",
+   2,
+   65.4,
+   185.0
+  ],
+  [
+   "Zimbabwe",
+   1,
+   -15.4,
+   -20.8
+  ]
+ ]
+}
