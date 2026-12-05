@@ -137,9 +137,9 @@ def cluster_card(k, name, blurb, examples, color):
 
 
 path_cards = (
-    cluster_card(0, "Fast growth, fast-rising emissions", "Incomes more than tripled, and emissions per person grew just as fast.", "China, India, Bangladesh, Viet Nam", "#B24A62")
-    + cluster_card(1, "Growth with cleaner power", "Incomes grew by about half while emissions per person barely moved, as electricity got much cleaner.", "Denmark, Germany, United Kingdom, Poland, Romania", "#6F8754")
-    + cluster_card(2, "Growth, rising emissions, no clean-up", "Similar income growth to the group above, but emissions climbed and the clean share of electricity slipped.", "Indonesia, Philippines, Brazil, Canada, Switzerland", "#F28BA0")
+    cluster_card(0, "Fast growth, fast-rising emissions", "Incomes more than tripled and emissions per person grew just as much.", "China, India, Bangladesh, Viet Nam", "#B24A62")
+    + cluster_card(1, "Growth with cleaner power", "Incomes grew by about half while emissions per person barely changed, since electricity got much cleaner.", "Denmark, Germany, United Kingdom, Poland, Romania", "#6F8754")
+    + cluster_card(2, "Growth, rising emissions, no cleaner power", "Income grew by about the same amount as the group above, but emissions went up and the clean share of electricity went down.", "Indonesia, Philippines, Brazil, Canada, Switzerland", "#F28BA0")
 )
 
 
@@ -151,9 +151,9 @@ def legend_item(cat, n, text):
 
 waffle_legend = '<ul class="wf-legend">' + "".join([
     legend_item("Absolute decoupling", 37, "The economy grew <em>and</em> total CO₂ went down."),
-    legend_item("Relative decoupling", 83, "The economy grew; emissions rose, but more slowly."),
+    legend_item("Relative decoupling", 83, "The economy grew and emissions rose, but more slowly."),
     legend_item("Coupled growth", 63, "Emissions rose as fast as (or faster than) the economy."),
-    legend_item("Contraction or stagnation", 2, "The economy shrank or stood still."),
+    legend_item("Contraction or stagnation", 2, "The economy shrank or stayed flat."),
 ]) + "</ul>"
 
 # ---------------------------------------------------------------------------------------------------------
@@ -167,10 +167,10 @@ PAGE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Can Countries Get Richer Without Costing the Earth? | Kathleen Purnama</title>
-<meta name="description" content="A data story about economic growth and carbon emissions: which countries have grown their economies while cutting CO₂, and what set them apart.">
+<meta name="description" content="A look at whether countries can grow their economies and still cut their CO₂ emissions, and what the countries that managed it have in common.">
 <meta name="theme-color" content="#FFD8DF">
 <meta property="og:title" content="Can Countries Get Richer Without Costing the Earth?">
-<meta property="og:description" content="Nearly three decades of data from almost 200 economies, and what they say about growth and carbon emissions.">
+<meta property="og:description" content="About 30 years of data from almost 200 economies on economic growth and carbon emissions.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23FFD8DF'/%3E%3Ccircle cx='50' cy='50' r='14' fill='%23A5B68D'/%3E%3Ccircle cx='50' cy='26' r='13' fill='%23FFAAB8'/%3E%3Ccircle cx='73' cy='43' r='13' fill='%23FFAAB8'/%3E%3Ccircle cx='64' cy='70' r='13' fill='%23FFAAB8'/%3E%3Ccircle cx='36' cy='70' r='13' fill='%23FFAAB8'/%3E%3Ccircle cx='27' cy='43' r='13' fill='%23FFAAB8'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23A5B68D'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -199,7 +199,7 @@ PAGE = """<!DOCTYPE html>
     <div class="hero-inner">
       <p class="kicker">A data story</p>
       <h1>Can countries get richer <em>without costing the Earth?</em></h1>
-      <p class="dek">We followed nearly three decades of data from almost 200 economies to find out whether growing an economy has to mean burning more carbon.</p>
+      <p class="dek">In this project, we looked at about 30 years of data from almost 200 economies to see whether an economy has to emit more carbon in order to grow.</p>
       <p class="byline">By <b>Kathleen Purnama</b> <span>with Tabish Navaid</span> · CS 215, Introduction to Data Science</p>
       <div class="cta"><a class="btn solid" href="#story">Start reading</a><a class="btn outline" href="#findings">Jump to the findings</a></div>
     </div>
@@ -207,17 +207,17 @@ PAGE = """<!DOCTYPE html>
   </section>
 
   <section class="numbers" aria-label="Key numbers">
-    <div class="num"><b>37</b><span>of 185 economies grew their economies <em>while their total CO₂ fell</em> (1995–2023)</span></div>
-    <div class="num"><b>47%</b><span>of high-income economies managed it. <em>No low-income economy did.</em></span></div>
-    <div class="num"><b>7</b><span>economies lost that title once the pollution <em>in the goods they buy</em> was counted</span></div>
+    <div class="num"><b>37</b><span>of 185 economies grew <em>while their total CO₂ went down</em> (1995–2023)</span></div>
+    <div class="num"><b>47%</b><span>of high-income economies did this, but <em>none of the low-income economies did.</em></span></div>
+    <div class="num"><b>7</b><span>economies stopped counting as a success once the CO₂ <em>in the goods they buy</em> was included</span></div>
   </section>
 
   <article class="story" id="story">
 
     <section class="prose lede reveal">
-      <p class="dropcap">For most of modern history, getting richer has meant burning more fuel. Factories, power plants, trucks and heating systems all run on energy, and for generations most of that energy came from coal, oil and gas. Burning them releases carbon dioxide (CO₂), a gas that traps heat in the atmosphere.</p>
-      <p>That leaves every country that wants a higher standard of living with an uncomfortable question: <strong>is damaging the environment simply the price of growth?</strong></p>
-      <p>We went looking for the answer in public data. The short version is that it is <em>not</em> inevitable. Some economies have grown while their emissions fell. But they are the exception, they are mostly wealthy, and the full story turns out to be more complicated than it first looks.</p>
+      <p class="dropcap">For a long time, getting richer has gone together with burning more fuel. Factories, power plants, trucks and heating all run on energy, and for most of history that energy came from coal, oil and gas. When these are burned, they release carbon dioxide (CO₂), a gas that traps heat in the atmosphere.</p>
+      <p>This leads to a question for any country that wants a higher standard of living: <strong>does growing the economy always mean harming the environment?</strong></p>
+      <p>To find out, we used public data. From what we found, the answer is <em>not always</em>, since some economies have grown while their emissions went down. However, these economies are the exception and most of them are wealthy, so the full answer is more complicated than it first looks.</p>
     </section>
 
     @@DIV@@
@@ -226,17 +226,17 @@ PAGE = """<!DOCTYPE html>
     <section class="prose reveal" id="background">
       <p class="eyebrow">Background</p>
       <h2>Why we asked this question</h2>
-      <p>Economic development has lifted living standards around the world, but it has also historically come with more energy use and more emissions. As countries continue to develop, it matters whether those two things must travel together.</p>
-      <p>We did not want to assume that growth is either good or bad for the environment. Instead, we let the data speak: we compared countries rich and poor, followed them across the years, and looked closely at the ones that broke the usual pattern.</p>
-      <h3>A few terms, in plain English</h3>
+      <p>Economic development has improved living standards around the world, but in the past it has also meant more energy use and more emissions. As more countries continue to develop, it matters whether the two have to go together.</p>
+      <p>We did not want to assume that growth is good or bad for the environment, so we compared rich and poor countries, followed them across the years, and looked closely at the ones that did not follow the usual pattern.</p>
+      <h3>A few terms to know</h3>
     </section>
 
     <section class="glossary reveal">
-      <div class="term">@@CORNER@@<h4>Income per person</h4><p>How much a country produces each year, divided by its population (GDP per capita). We use it as a stand-in for how prosperous a country is. Prices are adjusted so a dollar buys about the same thing everywhere and in every year.</p></div>
-      <div class="term">@@CORNER@@<h4>CO₂ per person</h4><p>The tonnes of carbon dioxide a country releases in a year, divided by its population. This lets us compare tiny and huge countries fairly.</p></div>
-      <div class="term">@@CORNER@@<h4>Carbon intensity</h4><p>How much CO₂ is released for each dollar of economic output. A lower number means the economy is more carbon-efficient.</p></div>
-      <div class="term">@@CORNER@@<h4>Decoupling</h4><p>When an economy grows without a matching rise in emissions. <b>Absolute</b> decoupling is the strict version: the economy grows <em>and</em> total CO₂ falls.</p></div>
-      <div class="term">@@CORNER@@<h4>Consumption-based emissions</h4><p>The CO₂ behind everything a country <em>buys and uses</em>, even when the goods were made abroad. The usual measure counts only what is released inside its borders.</p></div>
+      <div class="term">@@CORNER@@<h4>Income per person</h4><p>How much a country produces in a year divided by its population (GDP per capita). We use it to show how wealthy a country is. The values are adjusted for prices so that a dollar is worth about the same in every country and every year.</p></div>
+      <div class="term">@@CORNER@@<h4>CO₂ per person</h4><p>The tonnes of CO₂ a country releases in a year divided by its population. This makes it fair to compare small and large countries.</p></div>
+      <div class="term">@@CORNER@@<h4>Carbon intensity</h4><p>How much CO₂ is released for each dollar of economic output. A lower number means the economy emits less for the same amount of output.</p></div>
+      <div class="term">@@CORNER@@<h4>Decoupling</h4><p>When an economy grows without emissions growing along with it. <b>Absolute</b> decoupling is the strict version, where the economy grows <em>and</em> total CO₂ goes down.</p></div>
+      <div class="term">@@CORNER@@<h4>Consumption-based emissions</h4><p>The CO₂ behind everything a country <em>buys and uses</em>, even if the goods were made in another country. The usual measure only counts what is released inside the country’s borders.</p></div>
     </section>
 
     @@DIV@@
@@ -245,18 +245,18 @@ PAGE = """<!DOCTYPE html>
     <section class="prose reveal" id="how">
       <p class="eyebrow">How we did it</p>
       <h2>From raw numbers to answers</h2>
-      <p>You do not need a statistics background to follow what we did. Think of it as growing a garden, in four steps.</p>
+      <p>You don’t need to know any statistics to follow what we did. Here is the process in four steps.</p>
     </section>
 
     <section class="steps reveal">
-      <div class="step">@@S1@@<h4>1 · Gather</h4><p>We collected free public data on emissions and energy from <b>Our World in Data</b>, and on national income from the <b>World Bank</b>.</p></div>
-      <div class="step">@@S2@@<h4>2 · Tidy and match</h4><p>Each source names countries differently and covers different years. We lined them up, removed regional totals such as “World” and “Europe,” and kept real economies only.</p></div>
-      <div class="step">@@S3@@<h4>3 · Make fair comparisons</h4><p>We turned raw totals into measures that can be compared: emissions <em>per person</em>, emissions <em>per dollar</em>, and <em>change over time</em> since 1995.</p></div>
-      <div class="step">@@S4@@<h4>4 · Look for patterns</h4><p>We drew charts, measured how closely things move together, and sorted countries into groups with similar journeys. Then we asked what the patterns mean.</p></div>
+      <div class="step">@@S1@@<h4>1 · Gather</h4><p>We collected free public data on emissions and energy from <b>Our World in Data</b> and on national income from the <b>World Bank</b>.</p></div>
+      <div class="step">@@S2@@<h4>2 · Clean and match</h4><p>Each source names countries differently and covers different years, so we lined them up. We also removed regional totals such as “World” and “Europe” so that only real economies were left.</p></div>
+      <div class="step">@@S3@@<h4>3 · Make comparisons fair</h4><p>Raw totals can’t be compared directly, so we turned them into emissions <em>per person</em>, emissions <em>per dollar</em>, and <em>change over time</em> since 1995.</p></div>
+      <div class="step">@@S4@@<h4>4 · Look for patterns</h4><p>We made charts, measured how closely things move together, and grouped countries with similar paths. Then we looked at what the patterns mean.</p></div>
     </section>
 
     <section class="prose reveal">
-      <p>Not every country reports every number, especially lower-income ones. So each question below uses the economies that have the data it needs, between about 120 and 195 of them depending on the question. We say how many each time.</p>
+      <p>Not every country reports every number, especially lower-income ones. Because of this, each question below only uses the economies that have the data it needs, which is between about 120 and 195 of them. We say how many each time.</p>
     </section>
 
     @@DIV@@
@@ -264,15 +264,15 @@ PAGE = """<!DOCTYPE html>
     <!-- ======================= FINDINGS ======================= -->
     <section class="prose reveal" id="findings">
       <p class="eyebrow">What we found</p>
-      <h2>Six things the data showed us</h2>
+      <h2>Six main findings</h2>
     </section>
 
     <!-- ---------- Finding 1 ---------- -->
     <section class="chapter" id="f1">
-      <header class="chap-head reveal">@@B1@@<div><p class="eyebrow">Finding one</p><h3>Richer countries pollute more per person. But wealth is not destiny.</h3></div></header>
+      <header class="chap-head reveal">@@B1@@<div><p class="eyebrow">Finding one</p><h3>Richer countries emit more per person, but wealth is not the whole story.</h3></div></header>
 
       <div class="prose reveal">
-        <p>We began with a snapshot of 2023. Among 194 economies, the pattern is clear: the higher a country’s income per person, the more CO₂ each resident tends to emit. Our score for how closely the two line up was <strong>0.86 out of 1</strong>, a strong link.</p>
+        <p>We started with a snapshot of 2023. Among 194 economies, the higher a country’s income per person, the more CO₂ each resident tends to emit. The score for how closely the two line up was <strong>0.86 out of 1</strong>, which is a strong link.</p>
       </div>
 
       <figure class="figure reveal">
@@ -282,23 +282,23 @@ PAGE = """<!DOCTYPE html>
       </figure>
 
       <div class="read reveal">
-        <div><h5>How to read it</h5><p>Dots further right belong to richer countries; dots higher up emit more CO₂ per resident. Colors show the World Bank’s income groups.</p></div>
-        <div><h5>What we see</h5><p>The dots climb from lower left to upper right, so richer usually means more emissions. But look at the right-hand side: the cloud <b>fans out</b>. Countries with similar incomes can have wildly different footprints.</p></div>
+        <div><h5>How to read it</h5><p>Dots further to the right are richer countries and dots higher up emit more CO₂ per person. The colors are the World Bank’s income groups.</p></div>
+        <div><h5>What we see</h5><p>The dots go from the lower left to the upper right, which means richer countries usually emit more. However, on the right side the dots <b>spread out</b>, so countries with similar incomes can have very different footprints.</p></div>
       </div>
 
       <div class="prose reveal">
-        <p>Zoom in on the wealthiest quarter of countries and the gap is stark. Qatar emits about 33 tonnes of CO₂ per person each year. Macao emits about 1.3. Income alone explained less than half of the differences between countries in our model, so something else is going on. How a country makes its electricity, what its economy is built around and what it imports are the questions we take up next.</p>
+        <p>If we look at the wealthiest quarter of countries, the gap is large. Qatar emits about 33 tonnes of CO₂ per person each year while Macao emits about 1.3. In our model, income alone explained less than half of the differences between countries, so something else is going on. How a country makes its electricity and what it imports are two things we look at next.</p>
       </div>
 
       <figure class="figure reveal">
-        <figcaption><b>Same wealth bracket, very different footprints</b><span>The five highest and five lowest emitters among the richest quarter of economies, 2023</span></figcaption>
+        <figcaption><b>Similar wealth, very different emissions</b><span>The five highest and five lowest emitters among the richest quarter of economies, 2023</span></figcaption>
         @@F_WEALTHY@@
         <p class="src">t = tonnes of CO₂ per person. Source: Our World in Data; World Bank.</p>
       </figure>
 
       <div class="read reveal">
-        <div><h5>How to read it</h5><p>Each bar is one economy. Long red bars are high emitters; short green bars are low emitters. All ten are among the wealthiest.</p></div>
-        <div><h5>What we see</h5><p>Among the wealthiest economies, some emit about 3.5 tonnes per person (Sweden, Portugal, Switzerland) while others emit seven to nine times as much (Bahrain, Qatar). Wealth sets the stage, but it does not write the script.</p></div>
+        <div><h5>How to read it</h5><p>Each bar is one economy. The long red bars are high emitters and the short green bars are low emitters. All ten are among the wealthiest.</p></div>
+        <div><h5>What we see</h5><p>Some of the wealthiest economies emit about 3.5 tonnes per person (Sweden, Portugal, Switzerland) while others emit seven to nine times as much (Bahrain, Qatar). This shows that being wealthy does not decide how much a country emits.</p></div>
       </div>
     </section>
 
@@ -306,10 +306,10 @@ PAGE = """<!DOCTYPE html>
 
     <!-- ---------- Finding 2 ---------- -->
     <section class="chapter" id="f2">
-      <header class="chap-head reveal">@@B2@@<div><p class="eyebrow">Finding two</p><h3>The link between wealth and emissions is loosening.</h3></div></header>
+      <header class="chap-head reveal">@@B2@@<div><p class="eyebrow">Finding two</p><h3>The link between wealth and emissions is getting weaker.</h3></div></header>
 
       <div class="prose reveal">
-        <p>A snapshot can hide a lot, so we followed 186 economies year by year from 1995 to 2023. If getting richer has become less tied to polluting more, the link between the two should weaken over time.</p>
+        <p>A single year can hide a lot, so we followed 186 economies year by year from 1995 to 2023. If getting richer has become less tied to emitting more, the link between the two should get weaker over time.</p>
       </div>
 
       <figure class="figure reveal">
@@ -319,39 +319,39 @@ PAGE = """<!DOCTYPE html>
       </figure>
 
       <div class="read reveal">
-        <div><h5>How to read it</h5><p>A score of 1 means income perfectly predicts emissions; 0 means no relationship. A line sloping downward means the link is getting weaker.</p></div>
-        <div><h5>What we see</h5><p>Both lines drift down. The number match slid from <b>0.77 to 0.62</b>, and the ranking match from 0.90 to 0.86. Wealthier countries still emit more on average, but income explains less than it used to.</p></div>
+        <div><h5>How to read it</h5><p>A score of 1 means income perfectly predicts emissions and 0 means there is no relationship. If a line goes down, the link is getting weaker.</p></div>
+        <div><h5>What we see</h5><p>Both lines go down. The number match went from <b>0.77 to 0.62</b> and the ranking match went from 0.90 to 0.86. Wealthier countries still emit more on average, but income explains less than it did before.</p></div>
       </div>
 
       <div class="prose reveal">
-        <p>One piece of the puzzle is carbon efficiency: how much CO₂ an economy releases for each dollar it produces. But the improvement is not shared equally.</p>
+        <p>One reason could be carbon efficiency, which is how much CO₂ an economy releases for each dollar it produces. The improvement, however, is not the same for everyone.</p>
       </div>
 
       <figure class="figure reveal">
-        <figcaption><b>Carbon per dollar of output has halved in rich economies</b><span>Median carbon intensity by income group</span></figcaption>
+        <figcaption><b>Carbon per dollar has about halved in rich economies</b><span>Median carbon intensity by income group</span></figcaption>
         @@F_INTENSITY@@
         <p class="src">Hollow dots mark 1995, solid dots 2023. Income groups are today’s World Bank classifications. Source: Our World in Data; World Bank.</p>
       </figure>
 
       <div class="read reveal">
-        <div><h5>How to read it</h5><p>Lower is cleaner: each line shows how much CO₂ a typical economy in that group releases for every dollar it produces.</p></div>
-        <div><h5>What we see</h5><p>High-income economies cut their carbon intensity roughly in half (0.26 to 0.13). Low- and lower-middle-income economies moved the other way, with their carbon intensity creeping up.</p></div>
+        <div><h5>How to read it</h5><p>A lower line is cleaner. Each line shows how much CO₂ a typical economy in that group releases for every dollar it produces.</p></div>
+        <div><h5>What we see</h5><p>High-income economies cut their carbon intensity by about half (0.26 to 0.13). In contrast, low and lower-middle-income economies went the other way and their carbon intensity went up slightly.</p></div>
       </div>
 
       <div class="callout reveal">
-        <p class="callout-title">Efficient is not the same as clean</p>
-        <p>Becoming more efficient does not guarantee that emissions fall. China cut its carbon intensity by <b>61%</b>, yet its CO₂ per person still rose by <b>214%</b>, because its economy grew so quickly. Sweden and the United Kingdom, in contrast, grew richer <i>and</i> cut emissions per person.</p>
+        <p class="callout-title">Efficient does not mean low emissions</p>
+        <p>Becoming more efficient does not guarantee that emissions go down. China cut its carbon intensity by <b>61%</b>, but its CO₂ per person still went up by <b>214%</b> because its economy grew so fast. In contrast, Sweden and the United Kingdom got richer <i>and</i> cut their emissions per person.</p>
       </div>
 
       <figure class="figure reveal">
-        <figcaption><b>Six countries, six journeys</b><span>Income per person and CO₂ per person, 1995 to 2023</span></figcaption>
+        <figcaption><b>Six countries over time</b><span>Income per person and CO₂ per person, 1995 to 2023</span></figcaption>
         @@F_PATHS@@
         <p class="src">Each line starts at a hollow dot (1995) and ends at a solid dot (2023). Source: Our World in Data; World Bank.</p>
       </figure>
 
       <div class="read reveal">
-        <div><h5>How to read it</h5><p>Moving right means a country is getting richer. Moving up means each person emits more; moving down means they emit less.</p></div>
-        <div><h5>What we see</h5><p>The United States, United Kingdom and Sweden all moved <b>right and down</b>: richer, with lower emissions per person. China and India moved <b>right and up</b>, starting from far lower levels. Different countries, different directions.</p></div>
+        <div><h5>How to read it</h5><p>Moving right means the country is getting richer. Moving up means each person emits more and moving down means each person emits less.</p></div>
+        <div><h5>What we see</h5><p>The United States, United Kingdom and Sweden all moved <b>right and down</b>, meaning they got richer and emitted less per person. China and India moved <b>right and up</b>, and both started from much lower levels. So different countries went in different directions.</p></div>
       </div>
     </section>
 
@@ -359,10 +359,10 @@ PAGE = """<!DOCTYPE html>
 
     <!-- ---------- Finding 3 ---------- -->
     <section class="chapter" id="f3">
-      <header class="chap-head reveal">@@B3@@<div><p class="eyebrow">Finding three</p><h3>Some economies really have grown while cutting emissions. Most have not.</h3></div></header>
+      <header class="chap-head reveal">@@B3@@<div><p class="eyebrow">Finding three</p><h3>Some economies grew while cutting emissions, but most did not.</h3></div></header>
 
       <div class="prose reveal">
-        <p>Now to the heart of the question. For each of 185 economies, we compared how much its economy grew between 1995 and 2023 with how its <em>total</em> CO₂ emissions changed, and sorted each one into a category.</p>
+        <p>Now, for the main question. For each of 185 economies, we compared how much its economy grew between 1995 and 2023 with how its <em>total</em> CO₂ emissions changed, then put each one into a category.</p>
       </div>
 
       <figure class="figure reveal">
@@ -373,23 +373,23 @@ PAGE = """<!DOCTYPE html>
       </figure>
 
       <div class="read reveal">
-        <div><h5>How to read it</h5><p>Dark green flowers are the economies that pulled off the strict version of decoupling. Light green ones slowed the growth of emissions. Pink ones did not.</p></div>
-        <div><h5>What we see</h5><p>Only <b>37 of 185</b> (about one in five) grew while their total CO₂ fell. Another 83 slowed the growth of emissions without reversing it, and 63 saw emissions rise as fast as or faster than their economies.</p></div>
+        <div><h5>How to read it</h5><p>The dark green flowers are the economies that managed the strict version of decoupling. The light green ones slowed down the growth of their emissions, and the pink ones did not.</p></div>
+        <div><h5>What we see</h5><p>Only <b>37 of 185</b> (about one in five) grew while their total CO₂ went down. Another 83 slowed down the growth of emissions without reversing it, and 63 had emissions that rose as fast as or faster than their economies.</p></div>
       </div>
 
       <figure class="figure reveal">
-        <figcaption><b>Who gets to decouple?</b><span>Share of economies in each category, by income group</span></figcaption>
+        <figcaption><b>Which economies decoupled?</b><span>Share of economies in each category, by income group</span></figcaption>
         @@F_INCOME_BARS@@
         <p class="src">Colors match the flowers above: dark green = absolute decoupling, light green = relative, pink = coupled growth. Source: Our World in Data; World Bank.</p>
       </figure>
 
       <div class="read reveal">
-        <div><h5>How to read it</h5><p>Each bar is 100% of the economies in one income group, split by outcome. More dark green means more economies grew while cutting emissions.</p></div>
-        <div><h5>What we see</h5><p>Success is concentrated at the top. About <b>47%</b> of high-income economies did it, against 11% of upper-middle-income ones and <b>none</b> of the low or lower-middle-income economies in our data.</p></div>
+        <div><h5>How to read it</h5><p>Each bar is 100% of the economies in one income group, split by outcome. The more dark green there is, the more economies grew while cutting emissions.</p></div>
+        <div><h5>What we see</h5><p>Most of the success is at the top. About <b>47%</b> of high-income economies did it, compared to 11% of upper-middle-income ones and <b>none</b> of the low or lower-middle-income economies in our data.</p></div>
       </div>
 
       <div class="prose reveal">
-        <p>Denmark, Moldova and Estonia posted some of the biggest drops, each cutting total emissions by roughly half while their economies kept growing. But the success is rarely steady. Even Poland, the most consistent long-term decoupler we could track, managed to grow while cutting emissions in just <b>18 of 28 years</b>. Growing without adding emissions is possible, but it has not happened everywhere, or every year.</p>
+        <p>Denmark, Moldova and Estonia had some of the biggest drops, where each cut its total emissions by about half while its economy kept growing. But this was not steady. Even Poland, the most consistent long-term decoupler we could track, grew while cutting emissions in only <b>18 of 28 years</b>. So growing without adding emissions is possible, but it has not happened in every country or in every year.</p>
       </div>
     </section>
 
@@ -397,30 +397,30 @@ PAGE = """<!DOCTYPE html>
 
     <!-- ---------- Finding 4 ---------- -->
     <section class="chapter" id="f4">
-      <header class="chap-head reveal">@@B4@@<div><p class="eyebrow">Finding four</p><h3>Cleaner electricity is a big part of the story.</h3></div></header>
+      <header class="chap-head reveal">@@B4@@<div><p class="eyebrow">Finding four</p><h3>Cleaner electricity played a big role.</h3></div></header>
 
       <div class="prose reveal">
-        <p>What did the successful economies do differently? We looked at their electricity. We measured the share of power that comes from low-carbon sources (renewables such as wind, solar and hydro, plus nuclear) between 2000 and 2023, for 177 economies.</p>
+        <p>To see what the successful economies did differently, we looked at electricity. For 177 economies, we measured how much of their power comes from low-carbon sources (renewables such as wind, solar and hydro, plus nuclear) and how that changed from 2000 to 2023.</p>
       </div>
 
       <figure class="figure reveal">
-        <figcaption><b>The cleaner-power shift</b><span>Typical (median) change in the low-carbon share of electricity, 2000–2023, in percentage points</span></figcaption>
+        <figcaption><b>Change in clean electricity</b><span>Typical (median) change in the low-carbon share of electricity, 2000–2023, in percentage points</span></figcaption>
         @@F_ELEC@@
         <p class="src">Source: Our World in Data; World Bank. “Pts” = percentage points.</p>
       </figure>
 
       <div class="read reveal">
-        <div><h5>How to read it</h5><p>Each bar shows how much the clean share of a typical economy’s electricity grew. For example, going from 30% clean to 44% clean is a gain of 14 points.</p></div>
-        <div><h5>What we see</h5><p>Economies that grew while cutting emissions added about <b>14.5 points</b> of clean electricity, around <b>seven times</b> as much as those whose emissions merely grew more slowly (2.1 points).</p></div>
+        <div><h5>How to read it</h5><p>Each bar shows how much the clean share of electricity grew for a typical economy. For example, going from 30% clean to 44% clean is a gain of 14 points.</p></div>
+        <div><h5>What we see</h5><p>Economies that grew while cutting emissions added about <b>14.5 points</b> of clean electricity, which is around <b>seven times</b> as much as the economies whose emissions only grew more slowly (2.1 points).</p></div>
       </div>
 
       <div class="prose reveal">
-        <p>We also tested this with a simple statistical model that accounts for how rich a country was to begin with and how clean its electricity already was. A notably bigger shift toward clean power (by a standard statistical yardstick) was linked to about <b>2.5 times the odds</b> of decoupling. Starting out wealthy mattered even more.</p>
+        <p>We also tested this with a simple statistical model that takes into account how rich a country was at the start and how clean its electricity already was. A bigger shift toward clean power (measured in standard deviations) was linked to about <b>2.5 times the odds</b> of decoupling. Starting out wealthy mattered even more.</p>
       </div>
 
       <div class="callout soft reveal">
-        <p class="callout-title">A note of caution</p>
-        <p>This shows an association, not proof of cause and effect. Electricity is only one part of a country’s energy use, so it cannot explain everything on its own.</p>
+        <p class="callout-title">Keep in mind</p>
+        <p>This only shows an association and does not prove cause and effect. Electricity is also just one part of a country’s energy use, so it cannot explain everything by itself.</p>
       </div>
     </section>
 
@@ -428,10 +428,10 @@ PAGE = """<!DOCTYPE html>
 
     <!-- ---------- Finding 5 ---------- -->
     <section class="chapter" id="f5">
-      <header class="chap-head reveal">@@B5@@<div><p class="eyebrow">Finding five</p><h3>Trade can hide where the pollution really goes.</h3></div></header>
+      <header class="chap-head reveal">@@B5@@<div><p class="eyebrow">Finding five</p><h3>Trade can hide where the emissions really come from.</h3></div></header>
 
       <div class="prose reveal">
-        <p>So far we counted emissions where they are released: the smokestacks inside a country’s borders. But rich countries also buy goods made elsewhere, and the carbon released making them is counted in <em>the exporter’s</em> books. When we count the emissions behind what each country actually <em>consumes</em>, the picture shifts.</p>
+        <p>So far, we counted emissions where they are released, which is inside a country’s borders. However, rich countries also buy goods that are made elsewhere, and the CO₂ from making them is counted for <em>the country that exports them</em>. When we count the emissions behind what each country actually <em>consumes</em> instead, the picture changes.</p>
       </div>
 
       <figure class="figure reveal">
@@ -442,27 +442,27 @@ PAGE = """<!DOCTYPE html>
 
       <div class="read reveal">
         <div><h5>How to read it</h5><p>Bars to the right mean a group’s consumption causes more emissions than it produces at home. Bars to the left mean the opposite.</p></div>
-        <div><h5>What we see</h5><p>High-income economies together imported about <b>1.8 billion tonnes</b> of CO₂ on balance, while upper-middle-income economies were large net exporters.</p></div>
+        <div><h5>What we see</h5><p>Together, high-income economies imported about <b>1.8 billion tonnes</b> of CO₂ on balance, while upper-middle-income economies were large net exporters.</p></div>
       </div>
 
       <div class="prose reveal">
-        <p>This changes who counts as a success. Of 117 economies we could compare, <b>31</b> grew while cutting domestic emissions. Once emissions from consumption are used instead, only <b>25</b> do. Seven economies lose the label.</p>
+        <p>This changes which economies count as a success. Out of 117 economies we could compare, <b>31</b> grew while cutting their domestic emissions. When we use emissions from consumption instead, only <b>25</b> do, which means seven economies lose the label.</p>
       </div>
 
       <figure class="figure reveal">
-        <figcaption><b>Cleaner at home, not necessarily cleaner overall</b><span>Seven economies that cut domestic emissions but not consumption emissions, 1995–2023</span></figcaption>
+        <figcaption><b>Cleaner at home, but not overall</b><span>Seven economies that cut domestic emissions but not consumption emissions, 1995–2023</span></figcaption>
         @@F_DUMBBELL@@
         <p class="src">Source: Our World in Data; World Bank.</p>
       </figure>
 
       <div class="read reveal">
-        <div><h5>How to read it</h5><p>Each row compares two numbers for one country: how emissions released at home changed (red) and how emissions from what it consumes changed (green).</p></div>
-        <div><h5>What we see</h5><p>Belgium’s domestic emissions fell <b>33%</b> but its consumption-based emissions rose <b>55%</b>. The red dot says “cleaner”; the green dot says the shopping basket got dirtier.</p></div>
+        <div><h5>How to read it</h5><p>Each row compares two numbers for one country: how its emissions released at home changed (red) and how the emissions from what it consumes changed (green).</p></div>
+        <div><h5>What we see</h5><p>Belgium’s domestic emissions went down by <b>33%</b> but its consumption-based emissions went up by <b>55%</b>. The red dot makes it look cleaner, but the green dot shows that the goods it consumes caused more emissions.</p></div>
       </div>
 
       <div class="callout soft reveal">
         <p class="callout-title">What we can’t say</p>
-        <p>Data on consumption-based emissions is thinner, especially for low-income economies, and we cannot tell whether dirty industries were deliberately moved abroad. We only know the two ways of counting can disagree.</p>
+        <p>Data on consumption-based emissions is more limited, especially for low-income economies, and we cannot tell whether dirty industries were moved abroad on purpose. All we know is that the two ways of counting can give different answers.</p>
       </div>
     </section>
 
@@ -470,10 +470,10 @@ PAGE = """<!DOCTYPE html>
 
     <!-- ---------- Finding 6 ---------- -->
     <section class="chapter" id="f6">
-      <header class="chap-head reveal">@@B6@@<div><p class="eyebrow">Finding six</p><h3>There is no single path. We found three.</h3></div></header>
+      <header class="chap-head reveal">@@B6@@<div><p class="eyebrow">Finding six</p><h3>There is not just one path. We found three.</h3></div></header>
 
       <div class="prose reveal">
-        <p>Finally, we stopped imposing our own categories and let the data sort 179 economies into groups, based on how their income, emissions and clean-power share changed from 2000 to 2023. Three distinct paths emerged.</p>
+        <p>For the last question, we stopped using our own categories and let the data group 179 economies based on how their income, emissions and clean-power share changed from 2000 to 2023. This gave us three paths.</p>
       </div>
 
       <div class="paths reveal">@@PATH_CARDS@@</div>
@@ -485,12 +485,12 @@ PAGE = """<!DOCTYPE html>
       </figure>
 
       <div class="read reveal">
-        <div><h5>How to read it</h5><p>Right means incomes grew more; up means emissions per person grew more. Colors show which of the three paths the data assigned each economy to.</p></div>
-        <div><h5>What we see</h5><p>The two largest groups grew by about the same amount, roughly half. Yet one added only 7% to emissions per person while the other added 48%. <b>The same growth can lead to very different environmental outcomes.</b></p></div>
+        <div><h5>How to read it</h5><p>Right means incomes grew more and up means emissions per person grew more. The colors show which of the three paths each economy was placed in.</p></div>
+        <div><h5>What we see</h5><p>The two largest groups grew by about the same amount, roughly half. However, one added only 7% to its emissions per person while the other added 48%. <b>So the same amount of growth can lead to very different results for the environment.</b></p></div>
       </div>
 
       <div class="prose reveal">
-        <p>These groups describe general patterns, not fixed destinies. Individual economies within each group can have very different experiences.</p>
+        <p>These groups show general patterns, so individual economies in each group can still have very different experiences.</p>
       </div>
     </section>
 
@@ -500,15 +500,15 @@ PAGE = """<!DOCTYPE html>
     <section class="prose reveal" id="takeaways">
       <p class="eyebrow">Putting it together</p>
       <h2>So, can countries get richer without costing the Earth?</h2>
-      <p>Our answer is a qualified <strong>yes</strong>. Economic growth and falling emissions are not incompatible. But the success stories are uneven, and measuring progress honestly takes care.</p>
+      <p>Our answer is <strong>yes, but with conditions</strong>. Economic growth and falling emissions can go together, but only some economies have done it, and how we measure it changes the result.</p>
     </section>
 
     <section class="takeaways reveal">
-      <div class="tk">@@B1@@<p><b>It can be done, but it is rare.</b> Of 185 economies, 37 grew while emitting less CO₂ overall, mostly wealthy ones.</p></div>
-      <div class="tk">@@B2@@<p><b>Efficiency is not enough.</b> An economy can become far more carbon-efficient and still emit more, if it grows fast enough.</p></div>
-      <div class="tk">@@B3@@<p><b>How power is made matters.</b> Economies that decoupled added far more clean electricity than the rest.</p></div>
-      <div class="tk">@@B4@@<p><b>Where you count changes the answer.</b> Seven apparent success stories disappear once the carbon in imported goods is included.</p></div>
-      <div class="tk">@@B5@@<p><b>There are many paths.</b> Economies with similar growth ended up in very different places, depending on how their energy changed.</p></div>
+      <div class="tk">@@B1@@<p><b>It can be done, but it is rare.</b> Out of 185 economies, 37 grew while emitting less CO₂ overall, and most of them were wealthy.</p></div>
+      <div class="tk">@@B2@@<p><b>Efficiency is not enough.</b> An economy can become much more carbon-efficient and still emit more if it grows fast enough.</p></div>
+      <div class="tk">@@B3@@<p><b>How power is made matters.</b> Economies that decoupled added a lot more clean electricity than the rest.</p></div>
+      <div class="tk">@@B4@@<p><b>Where you count changes the answer.</b> Seven economies stop looking like success stories once the carbon in imported goods is included.</p></div>
+      <div class="tk">@@B5@@<p><b>There are many paths.</b> Economies with similar growth ended up in different places depending on how their energy changed.</p></div>
     </section>
 
     @@DIV@@
@@ -518,12 +518,12 @@ PAGE = """<!DOCTYPE html>
       <p class="eyebrow">Read with care</p>
       <h2>What this can’t tell us</h2>
       <ul class="plain-list">
-        <li><b>Patterns, not proof.</b> We found relationships between money and emissions, not evidence that one causes the other.</li>
-        <li><b>Missing data.</b> Some measures are patchy, especially for lower-income economies, so different questions use different sets of countries.</li>
-        <li><b>Income is not everything.</b> GDP says nothing about inequality, quality of life or who benefits from growth.</li>
-        <li><b>Only carbon.</b> We looked at CO₂, not biodiversity loss, water pollution or land use.</li>
-        <li><b>Today’s labels, yesterday’s data.</b> We used current World Bank income groups for the whole period, though some economies have moved between groups.</li>
-        <li><b>Simple models.</b> Our statistical models leave a lot unexplained, and the groups we found depend on the choices we made.</li>
+        <li><b>Patterns, not proof.</b> We found relationships between money and emissions, but we cannot say that one causes the other.</li>
+        <li><b>Missing data.</b> Some measures are incomplete, especially for lower-income economies, so different questions use different sets of countries.</li>
+        <li><b>Income is not everything.</b> GDP does not tell us about inequality, quality of life, or who benefits from growth.</li>
+        <li><b>Only carbon.</b> We looked at CO₂ only and not at other things like biodiversity loss, water pollution, or land use.</li>
+        <li><b>Current labels on past data.</b> We used today’s World Bank income groups for the whole period, even though some economies have moved between groups.</li>
+        <li><b>Simple models.</b> Our models leave a lot unexplained, and the groups we found depend on the choices we made.</li>
       </ul>
     </section>
 
@@ -533,8 +533,8 @@ PAGE = """<!DOCTYPE html>
         @@CORNER@@
         <p class="eyebrow">Behind the project</p>
         <h2>What surprised us</h2>
-        <p>Two findings changed how we think. First, <b>becoming more carbon-efficient does not necessarily mean emitting less</b>: growth can outrun the gains. Second, <b>some economies that looked like climate success stories no longer did</b> once trade was counted. Different ways of measuring the same thing can lead to very different conclusions.</p>
-        <p>This project was made by <b>Kathleen Purnama</b> (Economics) and <b>Tabish Navaid</b> (Computer Science) for CS 215, Introduction to Data Science. Kathleen led the economic framing, data cleaning and the questions on change over time, decoupling and trade. Tabish led the modeling and the questions on electricity and development paths.</p>
+        <p>Two findings surprised us the most. Firstly, <b>becoming more carbon-efficient does not always mean emitting less</b>, since growth can be faster than the efficiency gains. Secondly, <b>some economies that looked like climate success stories no longer did</b> once trade was included. This shows that measuring the same thing in different ways can lead to different conclusions.</p>
+        <p>This project was made by <b>Kathleen Purnama</b> (Economics) and <b>Tabish Navaid</b> (Computer Science) for CS 215, Introduction to Data Science. Kathleen led the economic framing, data cleaning, and the questions on change over time, decoupling, and trade. Tabish led the modeling and the questions on electricity and development paths.</p>
         <div class="cta left">
           <a class="btn solid" href="notebook.html">Read the technical walkthrough</a>
           <a class="btn outline" href="@@NB@@">Open the notebook on GitHub</a>
