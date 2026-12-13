@@ -115,6 +115,7 @@ svg { display: block; }
 .dropcap::first-letter { float: left; font: 600 4.6rem/.82 var(--serif); color: var(--rose-deep); padding: 8px 12px 0 0; }
 .prose strong, .prose b { color: var(--ink); }
 .prose em { color: var(--ink); }
+.questions { margin-bottom: 24px; }
 .plain-list { padding: 0; margin: 12px 0 0; list-style: none; }
 .plain-list li { position: relative; padding: 0 0 14px 34px; }
 .plain-list li::before { content: ""; position: absolute; left: 4px; top: 9px; width: 14px; height: 14px; border-radius: 50% 50% 50% 0; background: var(--rose); transform: rotate(-45deg); }
@@ -188,6 +189,10 @@ svg { display: block; }
 .chart .val { font-size: 13.5px; font-weight: 600; fill: var(--ink); }
 .chart .seg { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
 .chart .seg.light { fill: #fff; }
+.chart .panel-title { font: 600 17px var(--serif); fill: var(--ink); }
+.chart .legend.strong { font-weight: 600; fill: var(--ink); }
+.chart .zero.dashed { stroke-dasharray: 5 4; }
+.chart .dot.mark { stroke: var(--ink); stroke-width: 2.2; }
 .chart .wf use { transition: transform .15s; transform-box: fill-box; transform-origin: center; }
 .chart .wf:hover use { transform: scale(1.35) rotate(18deg); }
 .chart.waffle { margin: 4px 0 8px; }
@@ -198,21 +203,6 @@ svg { display: block; }
 .wf-legend b span { color: var(--ink-soft); font-weight: 500; }
 .wf-legend p { margin: 0; font-size: .86rem; line-height: 1.4; color: var(--ink-soft); }
 .wf-legend svg { flex: none; }
-
-/* ---------------- development paths ---------------- */
-.paths { max-width: var(--wide); margin: 30px auto 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-.path-card { background: var(--cream); border: 1px solid var(--line); border-top: 7px solid var(--accent); border-radius: 22px; padding: 18px 20px 20px; box-shadow: 0 10px 24px -20px rgba(94, 115, 68, .6); }
-.path-card header { margin-bottom: 8px; }
-.path-card h4 { font: 600 1.18rem/1.25 var(--serif); margin: 0; }
-.path-card .count { margin: 2px 0 0; font-size: .82rem; color: var(--ink-soft); }
-.path-card p { margin: 0 0 12px; font-size: .94rem; line-height: 1.55; color: var(--ink-soft); }
-.minis { display: grid; gap: 8px; margin-bottom: 12px; }
-.mini { display: grid; grid-template-columns: 112px 1fr 70px; gap: 8px; align-items: center; font-size: .8rem; }
-.mini span { color: var(--ink-soft); }
-.mini b { text-align: right; font-weight: 600; font-size: .82rem; }
-.track { height: 10px; border-radius: 99px; background: #EEF2E4; overflow: hidden; }
-.track i { display: block; height: 100%; border-radius: 99px; }
-.examples { font-size: .85rem !important; margin: 0 !important; }
 
 /* ---------------- takeaways ---------------- */
 .takeaways { max-width: var(--col); margin: 6px auto 0; display: grid; gap: 14px; }
@@ -270,7 +260,6 @@ svg { display: block; }
   .chap-head { gap: 14px; }
   .badge { width: 58px; height: 58px; }
   .badge b { font-size: 1.2rem; }
-  .mini { grid-template-columns: 96px 1fr 62px; }
   .figure { padding: 14px 10px 16px; border-radius: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {

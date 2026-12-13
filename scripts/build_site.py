@@ -120,6 +120,8 @@ CALLOUT = re.compile(r"^#{3,4}\s+(.*(Conclusion|Observations).*)$", re.M)
 
 def render_markdown(text, headings, used):
     """Render a markdown cell, registering h2/h3 headings for the table of contents."""
+    # Colab accepts "###Heading"; standard Markdown needs a space after the #'s.
+    text = re.sub(r"^(#{1,6})(?=[^#\s])", r"\1 ", text, flags=re.M)
     tokens = md.parse(text)
     for i, tok in enumerate(tokens):
         if tok.type == "heading_open" and tok.tag in ("h2", "h3"):
@@ -145,39 +147,40 @@ def main():
     used, toc, sections = set(), [], []
     current = None
 
-    # Cell 0 is the title/introduction (rendered in the hero).
-    intro_md = join(cells[0]["source"])
-    intro_body = intro_md.split("## Introduction", 1)[1].strip()
+    # Cell 0 holds the title block, the introduction and the start of the first section.
+    first = join(cells[0]["source"])
+    intro_md, first_section = re.split(r"(?m)^(?=## )", first, maxsplit=1)
+    intro_md = intro_md[intro_md.index("### A note on our presentation"):]
 
+    def add(source):
+        """Add a markdown cell, starting a new section at every level-2 heading."""
+        nonlocal current
+        for part in re.split(r"(?m)^(?=## )", source):
+            if not part.strip():
+                continue
+            m = re.match(r"## +(.*)", part)
+            if m:
+                title = m.group(1).strip()
+                q = re.match(r"(Q\d):\s*(.*)", title)
+                num, title = (q.group(1), q.group(2)) if q else ("✿", title)
+                current = {"num": num, "title": title, "slug": slugify(title, used), "subs": [], "html": []}
+                sections.append(current)
+                part = part.split("\n", 1)[1] if "\n" in part else ""
+            if part.strip():
+                hs = []
+                current["html"].append(render_markdown(part, hs, used))
+                current["subs"].extend((t, s) for tag, t, s in hs if tag == "h3")
+
+    add(first_section)
     for idx, cell in enumerate(cells[1:], start=1):
-        src = join(cell["source"])
-        if cell["cell_type"] == "markdown" and re.match(r"\s*##\s+\d+\.", src):
-            m = re.match(r"\s*##\s+(\d+)\.\s+(.*)", src)
-            num, title = m.group(1), m.group(2).strip()
-            slug = slugify(f"{num}-{title}", used)
-            current = {"num": num, "title": title, "slug": slug, "subs": [], "html": []}
-            sections.append(current)
-            parts = src.strip().split("\n", 1)
-            rest = parts[1].strip() if len(parts) > 1 else ""
-            if rest:
-                current["html"].append(render_markdown(rest, [], used))
-            continue
-        if current is None:
-            continue
         if cell["cell_type"] == "markdown":
-            hs = []
-            current["html"].append(render_markdown(src, hs, used))
-            current["subs"].extend((t, s) for tag, t, s in hs if tag == "h3")
+            add(join(cell["source"]))
         elif cell["cell_type"] == "code":
             current["html"].append(render_code(cell, idx))
 
-    # ----- research-question cards (from the "### 4.x Research Question N: ..." headings)
-    rq_cards = []
-    for sec in sections:
-        for title, slug in sec["subs"]:
-            m = re.match(r"4\.\d+\s+Research Question (\d+):\s*(.*)", title)
-            if m:
-                rq_cards.append((m.group(1), m.group(2), slug))
+    # ----- research-question cards, one for each "## Qn:" section
+    rq_cards = [(sec["num"][1:], sec["title"], sec["slug"]) for sec in sections if sec["num"].startswith("Q")]
+    conclusion = next(sec["slug"] for sec in sections if sec["title"].startswith("Can countries get richer"))
 
     # ----- table of contents
     toc_html = []
@@ -202,7 +205,7 @@ def main():
         for n, t, slug in rq_cards
     )
 
-    intro_html = md.render(intro_body)
+    intro_html = render_markdown(intro_md, [], used)
     n_code = sum(1 for c in cells if c["cell_type"] == "code")
     n_figs = len(list(IMG_DIR.glob("*.png")))
 
@@ -216,7 +219,7 @@ def main():
         "@@REPO_URL@@": REPO_URL,
         "@@N_CODE@@": str(n_code),
         "@@N_FIGS@@": str(n_figs),
-        "@@PYGMENTS@@": "",
+        "@@CONCLUSION@@": conclusion,
     }.items():
         page = page.replace(key, val)
     (ROOT / "notebook.html").write_text(page)
@@ -228,8 +231,8 @@ TEMPLATE = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Can Countries Get Richer Without Costing the Earth? | Kathleen Purnama</title>
-<meta name="description" content="Data science final project exploring economic development, carbon emissions, and the global energy transition across 185+ economies, 1995-2023.">
+<title>Can Countries Get Richer Without Costing the Earth? | Tabish Navaid and Kathleen Purnama</title>
+<meta name="description" content="CS 215 final project by Tabish Navaid and Kathleen Purnama on economic growth and carbon emissions, 1995-2023.">
 <meta name="theme-color" content="#FFD8DF">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='28' fill='%23FFAAB8'/%3E%3Ccircle cx='50' cy='50' r='24' fill='%23A5B68D'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -241,7 +244,7 @@ TEMPLATE = """<!DOCTYPE html>
 <div class="progress" id="progress"></div>
 
 <header class="topbar">
-  <a class="brand" href="index.html"><span class="dot"></span>Kathleen Purnama</a>
+  <a class="brand" href="index.html"><span class="dot"></span>Navaid &amp; Purnama</a>
   <nav>
     <a class="btn outline" href="index.html">← Back to the story</a>
     <button class="btn ghost" id="toggle-code" type="button" aria-pressed="false">Show all code</button>
@@ -255,20 +258,20 @@ TEMPLATE = """<!DOCTYPE html>
     <div class="hero-inner">
       <p class="eyebrow">Technical walkthrough · CS 215 · Final Project</p>
       <h1>Can Countries Get Richer <em>Without Costing the Earth?</em></h1>
-      <p class="subtitle">Economic development, carbon emissions, and the global energy transition</p>
-      <p class="byline">By <strong>Kathleen Purnama</strong> <span class="with">with Tabish Navaid</span></p>
+      <p class="subtitle">Economic growth and carbon emissions, 1995-2023</p>
+      <p class="byline">By <strong>Tabish Navaid</strong> and <strong>Kathleen Purnama</strong></p>
       <div class="cta">
-        <a class="btn solid" href="#findings">Key findings</a>
-        <a class="btn outline" href="#1-data-acquisition-and-exploration">Read the analysis</a>
+        <a class="btn solid" href="#@@CONCLUSION@@">Our conclusion</a>
+        <a class="btn outline" href="#getting-to-know-our-data">Read the analysis</a>
         <a class="btn outline" href="@@NB_URL@@">View notebook</a>
       </div>
     </div>
   </section>
 
-  <div class="stats" id="findings">
-    <div class="stat"><b>185</b><span>economies in the decoupling analysis</span></div>
-    <div class="stat"><b>37</b><span>grew while total CO₂ fell (1995–2023)</span></div>
-    <div class="stat"><b>7</b><span>lost that status once trade is counted</span></div>
+  <div class="stats">
+    <div class="stat"><b>37</b><span>of 185 economies grew while total CO₂ fell (1995–2023)</span></div>
+    <div class="stat"><b>55</b><span>of 179 got richer per person and emitted less per person (2000–2023)</span></div>
+    <div class="stat"><b>7</b><span>lost absolute decoupling once trade is counted, and 1 gained it</span></div>
     <div class="stat"><b>6</b><span>research questions</span></div>
   </div>
 
@@ -282,9 +285,8 @@ TEMPLATE = """<!DOCTYPE html>
 
     <article class="content">
       <section class="intro card">
-        <h2 class="plain">Introduction</h2>
-        <div class="md">@@INTRO@@</div>
-        <h3 class="rq-head">The six research questions</h3>
+        @@INTRO@@
+        <h3 class="rq-head">Jump to a question</h3>
         <div class="rq-grid">@@RQ@@</div>
         <p class="meta-line">@@N_CODE@@ code cells · @@N_FIGS@@ figures · data from Our World in Data and the World Bank</p>
       </section>
@@ -295,7 +297,7 @@ TEMPLATE = """<!DOCTYPE html>
 </main>
 
 <footer class="footer">
-  <p>© 2026 Kathleen Purnama · CS 215 Final Project</p>
+  <p>© 2026 Tabish Navaid and Kathleen Purnama · CS 215 Final Project</p>
   <p><a href="@@NB_URL@@">Source notebook</a> · <a href="@@REPO_URL@@">Repository</a></p>
 </footer>
 

@@ -1,7 +1,10 @@
 # Data-Science-Final-Project
 
-This repository is used as part of my Data Science class' final project as a space to document my ideas, research, and progress. As part of my final project, I hope to use data science research methods to explore the relationship between economic development and environmental sustainability across different countries and to analyze whether there is a positive relationship between the two. Additionally, I will also be analyzing renewable energy usage in each countries over time, how they have been utilized, and how countries grow their business and reduce their environmental impact.
+**Can countries get richer without costing the Earth?** Economic growth and carbon emissions, 1995-2023.
 
+By **Tabish Navaid** and **Kathleen Purnama**, for CS 215: Introduction to Data Science.
+
+We look at whether richer economies emit more CO₂ per person, whether that link is changing, which economies have grown while cutting their total emissions, what role cleaner electricity might play, and whether the answer changes when emissions from trade are counted.
 
 ## Project Website
 
